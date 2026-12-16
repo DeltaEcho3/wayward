@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tool servers: let the assistant use your own tool servers · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/outside-tools"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/outside-tools">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<style>
+:root{--bg:#fff;--fg:#15171a;--muted:#5b6270;--card:#f4f5f7;--line:#e3e5e9;--accent:#6c4dff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b0b12;--fg:#e9eaec;--muted:#9aa1ad;--card:#15151c;--line:#26262e;--accent:#9d8bff;color-scheme:dark}
+.theme{flex:none;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--fg);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme:hover,.theme:focus-visible{border-color:var(--accent);outline:none}.theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;gap:14px;padding:8px 0 24px;border-bottom:1px solid var(--line);margin-bottom:24px}
+header img{width:48px;height:48px;border-radius:12px}header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:20px}
+.brand{background:linear-gradient(90deg,#1e9bff,#6c4dff,#e6409b,#ff9a3c);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--muted);font-size:14px;text-decoration:none}
+a{color:var(--accent)}h1{line-height:1.2}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--card)}
+code{background:var(--card);padding:2px 5px;border-radius:5px;font-size:14px}
+.draft{background:#fff4e5;color:#7a4a00;border:1px solid #f5c98a;padding:12px 14px;border-radius:10px;margin-bottom:20px}
+:root[data-theme="dark"] .draft{background:#2a1f0e;color:#f5c98a;border-color:#5a4220}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 8px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.crumbs a{color:var(--muted)}.crumbs form{margin-left:auto}.kind{color:var(--muted);font-size:14px;margin-top:-8px}
+.shots{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0}.shots figure{margin:0;flex:0 1 300px;max-width:100%}
+.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.shot-missing{aspect-ratio:9/20;border:2px dashed var(--line);border-radius:14px;padding:16px;font-size:13px;color:var(--muted);overflow:hidden}
+.shot-missing b{display:block;color:var(--fg);margin-bottom:6px;word-break:break-all}
+ul.pages{padding-left:20px}ul.pages li{margin:4px 0}.cats{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.cats .card{margin:0}.cats h2{font-size:18px;margin:0 0 4px}.cats p{margin:0;color:var(--muted);font-size:14px}
+input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.crumbs input[type=search]{width:180px;padding:4px 8px;font-size:14px}#results{padding-left:20px}#results .muted{color:var(--muted);font-size:14px}
+</style></head>
+<body><main><header><img src="../../icon.png" alt=""><a href="../../index.html"><span class="brand">Wayward</span></a><nav><a href="../../index.html">Home</a><a href="../../help/index.html">Help</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a><a href="../../support.html">Support</a><a href="../../oss/">Open-source parts</a></nav><button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">AI assistant</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>Tool servers: let the assistant use your own tool servers</h1><p class="kind">How-to</p><p>Tool servers let the assistant use tools on a server you add, like your task list or your notes. Nothing is connected until you add a server yourself.</p>
+<h2 id="before-you-start">Before you start</h2>
+<ul>
+<li>You need the HTTPS URL of an MCP tool server (it must start with <code>https://</code>).</li>
+<li>Add only servers you trust. A server writes its own descriptions of its tools, and Wayward can't check what it does with what you send it.</li>
+</ul>
+<h2 id="add-a-server">Add a server</h2>
+<p>Open <strong>Settings</strong> &gt; <strong>AI assistant</strong> &gt; <strong>Tool servers</strong>. If your device has a screen lock, Wayward requires your fingerprint, face, or PIN first. That authentication protects this settings screen only; the approval card in chat does not require it.</p>
+<p>The screen starts with one line about what it does. <strong>How it works</strong> opens the whole story in a sheet. The servers you added come next, each with its tools, and then the button to add one.</p>
+<ol>
+<li>Tap <strong>Add a server</strong>. Once you have one, the button says <strong>Add another server or account</strong>.</li>
+<li>Type the server's address under <strong>Server address (https://…)</strong>.</li>
+<li>Tap <strong>Add</strong>.</li>
+</ol>
+<div class="shots"><figure><img src="../img/ext-tools-add.webp" width="720" height="1600" loading="lazy" alt="Settings &gt; AI assistant &gt; Tool servers &gt; Add a server: the note on servers and accounts, Server address (https://…), More options and Add"></figure></div>
+<p>To use two accounts on one server, add its address again with a name for each, such as Work and Personal. Tap <strong>More options</strong> in the sheet, then type the name under <strong>Account name (optional, such as Work)</strong>.</p>
+<p>While Wayward checks the server or signs in, the sheet's button says <strong>Working…</strong>, with <strong>Cancel</strong> beside it. <strong>Cancel</strong> stops at once, and Wayward keeps nothing. If a server or a sign-in site takes more than about two minutes over one step, Wayward stops by itself.</p>
+<h2 id="sign-in">Sign in</h2>
+<p>If the server requires sign-in, Wayward first reads the sign-in details from the addresses the server specifies. A confirmation dialog then opens, such as <strong>Sign in for tasks.example?</strong> with your server's name. Nothing is registered and no page loads until you confirm. The dialog lists:</p>
+<ul>
+<li>the site Wayward first gives its name to, when it registers itself at a site that is none of the three below,</li>
+<li>the site you sign in on,</li>
+<li>the authentication server that issues Wayward's token,</li>
+<li>the server that receives the token.</li>
+</ul>
+<p>It also notes when any of these uses a different domain than the server you added, which is common for many services. If you recognize those domains, tap <strong>Continue</strong>. <strong>Cancel</strong> aborts sign-in and saves nothing.</p>
+<p>The sign-in page then opens in a private window of its own. It shares nothing with your tabs. Wayward writes none of its data to your phone's storage, and clears its cookies and site data when it closes. The top of the window always names the site of the page you are on.</p>
+<p>You can switch away from Wayward during sign-in (for example, to retrieve a code from an authenticator app or email) and return to finish. If you left Wayward and your device has a screen lock, the Tool servers screen requires authentication again when sign-in completes.</p>
+<h3 id="if-the-service-needs-an-app-id">If the service needs an app ID</h3>
+<p>Most services let Wayward register itself, and you leave the app ID box empty. Some don't. Then the sign-in stops and says <strong>This service requires an app ID. Register an app in your account there, then add this server again with the ID under App ID.</strong></p>
+<ol>
+<li>Register an app in your account at the service.</li>
+<li>If the service asks for a redirect URI, enter <code>http://localhost:3000/wayward-mcp-callback</code>. You can find it under <strong>More options</strong> in the <strong>Add a server</strong> sheet below the app ID field; hold it to select and copy.</li>
+<li>Type the ID the service gives you under <strong>App ID (optional, only if the service gave you one)</strong>. Type the server's address too, and tap <strong>Add</strong>.</li>
+</ol>
+<p>Wayward keeps the app ID with the server and uses it when you sign in again. There is no box for an app secret: Wayward signs in without one.</p>
+<h2 id="turn-a-tool-on">Turn a tool on</h2>
+<p>Every tool starts off. Each row shows the tool's title (or its name, if it has no title) and what the server says it does.</p>
+<p>Tap a tool's switch. Before it goes on, a box, <strong>Turn this tool on?</strong>, shows everything the server wrote that the assistant will be given about that tool:</p>
+<ul>
+<li>its name. If a tool has a title, you see its title and then its real name in brackets, such as "Search notes (search_notes)". The name is what the assistant is given.</li>
+<li>the server's description</li>
+<li>its inputs, exactly as the server wrote them</li>
+</ul>
+<p>This text comes directly from the server, not Wayward, so review it carefully. If the text contains invisible Unicode control characters, Wayward displays their code points explicitly (such as <code>&lt;U+202E&gt;</code>), as some control characters can reverse or disguise text. Tap <strong>Turn on</strong> to enable the tool, or close the dialog with Back or a tap outside to leave it off.</p>
+<p>While a tool is on, your AI provider gets that text with every message. With it go the server's site and the account name you gave it.</p>
+<p>Wayward allows 64 tools on at once, and 60,000 characters in all of what the assistant is given about them. If a tool would pass that, its switch says so. Turn another tool off first.</p>
+<p>If a tool later changes on the server, Wayward turns it off and says <strong>Changed on the server since you turned it on.</strong> Tap its switch to read it again.</p>
+<h2 id="when-the-assistant-uses-a-tool">When the assistant uses a tool</h2>
+<p>Each time, a card asks you first, such as <strong>Send this to tasks.example?</strong> with your server's name. It shows:</p>
+<ul>
+<li>the tool, by its title and its real name,</li>
+<li>every input that would be sent, in full,</li>
+<li>what the server says the tool does (only reads, can change things, can delete or overwrite), and that Wayward can't check that,</li>
+<li>which sites this chat has read, since words on a page could be what made the assistant ask,</li>
+<li>that the server's answer goes to your AI provider.</li>
+</ul>
+<p>The inputs are in a box that scrolls. If they don't all fit, a line over the box says how many characters they are. Scroll the box to read all of them before you answer. Characters you can't see show as their codes here too.</p>
+<p>Nothing is sent until you tap <strong>Allow</strong>. Tap <strong>Deny</strong> and nothing goes. This card comes up every time, whatever you chose in <strong>How it acts</strong>.</p>
+<p>Just before the card, Wayward asks the server for its list of tools again, signed in as you. That shows whether the tool is still the one you turned on.</p>
+<p>The assistant can't use an external tool from a private tab or a locked tab.</p>
+<p>The inputs and the server's answer stay in the chat, as the rest of the chat does. A chat you export and a message's receipt name the server, the account name and the tool.</p>
+<h2 id="send-to-a-tool">Send to a tool</h2>
+<p><strong>External Tools</strong> is in <strong>Settings</strong> &gt; <strong>Labs</strong>, off by default. With it enabled, you can send one item at a time directly to a tool you have turned on:</p>
+<ul>
+<li>an answer from the assistant, with <strong>Send</strong> under the answer in the chat. In <strong>Ask about an image</strong>'s own sheet, the button under the answer is <strong>Send to a tool</strong>.</li>
+<li>a saved page, a collection or a highlight, from its <strong>⋮</strong> menu.</li>
+<li>a file kept inside Wayward, from its <strong>⋮</strong> menu in Downloads. A file you moved or saved to a phone folder isn't offered.</li>
+</ul>
+<p>If no tool is turned on yet, the sheet says so in one line and offers <strong>Set up a tool</strong>, which opens <strong>Tool servers</strong>.</p>
+<div class="shots"><figure><img src="../img/send-no-tool.webp" width="720" height="1600" loading="lazy" alt="External Tools with no tool enabled: a brief explanation of tool servers and Set up a tool"></figure></div>
+<p>The sheet shows the item you're sending with its type beneath the name (such as "Collection · 2 pages"). Below it, each enabled tool appears with its server name. Tap the tool you want to use. Tools that can't accept that item type are grayed out with a brief reason. These rules apply:</p>
+<ul>
+<li>Text goes into a plain-text input of the tool. If a tool has multiple text inputs, Wayward selects one and the confirmation card displays "Target field:" followed by that input's name. To use the next compatible input instead, tap <strong>Change</strong>; the card closes without sending and reopens for the next input.</li>
+<li>A file goes only in an input that the tool marks as a file (<code>contentEncoding: base64</code> in its input details). Wayward never guesses.</li>
+<li>If a tool requires additional fields (such as a title), the assistant fills them in using only the item's name and your note, without receiving the item's text or file contents. If the assistant is disabled, those tools cannot be selected.</li>
+</ul>
+<p>A collection is sent as a structured list: each page's title, domain, URL, and saved date, plus the collection's highlights (it does not send full page text). A saved page is sent with its saved text.</p>
+<p>Then the card comes, on Wayward's own sheet. It shows the server and the tool, every other input, and the thing you're sending under the input it goes in:</p>
+<ul>
+<li>text, every character of it,</li>
+<li>a file, shown with its filename, file type, size, and SHA-256 fingerprint prefix so you can verify what the server received.</li>
+</ul>
+<p>Nothing goes until you tap <strong>Send</strong>. Wayward makes a copy of a file for the card and sends that copy, so what goes is what the card named. If the copy changes before the send starts, nothing goes. If it changes while it is being sent, Wayward stops the send, but the part sent before the change may already have reached the server.</p>
+<p>Inputs the assistant filled in are in bold on the card.</p>
+<p>The server's answer shows on the sheet, marked as its own words. It doesn't go to your AI provider or into a chat. If the server answered before the whole file had gone (for example, because the file is too big for it), the sheet says so.</p>
+<p>The <strong>Tool servers</strong> screen lists what you sent this way under <strong>Recent sends</strong>, newest first. Each one shows when it went, the server and the tool, and the name and size of what went. It keeps the last 50, and never the item itself. <strong>Disconnect</strong> keeps the list. <strong>Clear assistant data</strong>'s <strong>Tool servers</strong> row, Emergency delete, Exit Wayward and Delete everything when Wayward closes remove it.</p>
+<p>Limits:</p>
+<ul>
+<li>Text: up to 100,000 characters. A file: up to 5 MB. Wayward doesn't cut anything to fit. If it's too big, the sheet says so.</li>
+<li>Before the first send after returning to Wayward, device authentication is required if your device has a screen lock. If Wayward locks again while the confirmation card is open (when you leave the app or the screen turns off), the sheet closes and nothing is sent.</li>
+<li>Nothing is sent from a private tab, from a private tab's download, in guest mode, or from a chat that was given pages Wayward remembers. A download from a locked space asks you to unlock that space first.</li>
+</ul>
+<p>In a chat you can also ask the assistant to send something. Name it in your own typed message:</p>
+<ul>
+<li>a file by its full name with its ending, such as "send report.pdf to my notes". "Summarize this document" doesn't name document.pdf.</li>
+<li>a collection or a saved page by its name in quotation marks, such as 'send "Trip ideas" to my notes'.</li>
+</ul>
+<p>The assistant can send only what your own typed message explicitly names, and only while answering that message. Text pre-filled by Wayward or shared from another app doesn't count, and editing pre-filled text doesn't unlock it. A web page cannot trigger a send on its own. Wayward still requires device authentication first, re-verifies everything after you approve, and shows the same confirmation card with the exact content to be sent before sending.</p>
+<p>In a chat, the server's whole answer goes to your AI provider, as any external tool's answer does (up to 20,000 characters of text).</p>
+<h2 id="sign-in-again-or-remove-a-server">Sign in again, or remove a server</h2>
+<p>If a server stops accepting your sign-in, its row says <strong>Sign in again</strong>. The tools you turned on stay on.</p>
+<p><strong>Disconnect</strong> removes the server, its tools, and its saved sign-in from your device after asking you to confirm (<strong>Disconnect</strong> or <strong>Keep</strong>). It does not notify the remote service, which may still accept Wayward's authentication token until you revoke Wayward's access in your account settings there.</p>
+<p><strong>Clear assistant data</strong> has an <strong>Tool servers</strong> row that removes them all. Emergency delete, Exit Wayward and Delete everything when Wayward closes remove them too. None of these tell the service either.</p>
+<h2 id="what-shields-don-t-cover">What Shields don't cover</h2>
+<p>Wayward's connections to tool servers and their sign-in servers do not pass through uBlock Origin or Secure DNS. They always use HTTPS.</p>
+<h2 id="if-something-goes-wrong">If something goes wrong</h2>
+<ul>
+<li><strong>Enter a valid HTTPS server address.</strong> The address must start with https.</li>
+<li><strong>This server is already added. To add another account on it, enter an account name.</strong> Type a name under the address, such as Work.</li>
+<li><strong>The server timed out</strong> The server or its sign-in server didn't finish a step within about two minutes. Try again later.</li>
+<li><strong>Canceled. Nothing was saved.</strong> You tapped <strong>Cancel</strong> while Wayward was working.</li>
+<li>A message starting with the server's name and <strong>returned an error (server text, not from Wayward):</strong> shows the server's own error text. Wayward shortens it and removes your authentication token if the server echoed it; tokens are also removed from tool responses.</li>
+<li><strong>This tool's input details are too large for Wayward to display, so it can't be enabled.</strong> Wayward only lets you turn on a tool whose whole text it can show you first.</li>
+</ul>
+<p>If the assistant shared pages that <strong>Wayward remembers</strong> (Labs) with your AI provider in a chat, that chat can't use external tools any more. Start a new chat to use them again. Pages you read never go to an external tool.</p><h2>More in AI assistant</h2><ul class="pages"><li><a href="set-up.html">Set up the assistant with your own key</a></li><li><a href="chat.html">Ask about a page</a></li><li><a href="ways-to-ask.html">Other ways to ask the assistant</a></li><li><a href="compare-tabs.html">Compare your tabs</a></li><li><a href="tasks-approvals.html">Let it do things, with your OK</a></li><li><a href="clean-up-page.html">Clean up this page: hide elements of a site</a></li><li><a href="ask-about-image.html">Ask about an image</a></li><li><a href="saved-tasks.html">Receipts and saved tasks</a></li><li><a href="save-chat.html">Save, open or delete a chat</a></li><li><a href="name-personality.html">Name it and set how it talks</a></li></ul>
+</main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

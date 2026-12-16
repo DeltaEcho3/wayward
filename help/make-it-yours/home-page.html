@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Change how the start page looks · Wayward help</title><script defer src="../taps.js"></script>
+<title>Change how the start page looks · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/make-it-yours-home-page"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/make-it-yours-home-page">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
 <style>
@@ -41,17 +41,17 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <li><strong>Normal</strong>, by default: colorful buttons and tiles.</li>
 <li><strong>Minimal</strong> is quieter: neutral grays, round shortcuts, and three parts at most (see below). Its buttons are plain, and the blocked count is one line.</li>
 </ul>
-<div class="shots"><figure><img src="../img/cust-look-list.webp" width="720" height="1600" loading="lazy" alt="Customize &gt; Start page, Look: Normal or Minimal"></figure><figure><img src="../img/home-minimal.webp" width="720" height="1600" loading="lazy" alt="The Minimal look: neutral greys, round shortcuts, three parts at most (Logo, Shortcuts and Your tabs at first)"></figure></div>
-<h2 id="your-own-picture">Your own picture</h2>
+<div class="shots"><figure><img src="../img/cust-look-list.webp" width="720" height="1600" loading="lazy" alt="Customize &gt; Start page, Look: Normal or Minimal"></figure><figure><img src="../img/home-minimal.webp" width="720" height="1600" loading="lazy" alt="The Minimal look: neutral grays, round shortcuts, and at most three sections (Logo, Shortcuts, and Your tabs by default)"></figure></div>
+<h2 id="custom-wallpaper">Custom wallpaper</h2>
 <ol>
 <li>Tap <strong>Wallpaper</strong> and pick a photo.</li>
 <li>The start page shows it behind everything, with its words in light or dark, whichever reads best on your picture. A private tab's start page doesn't show it: it keeps the private tabs' own colors.</li>
 <li><strong>Frosted glass</strong> softens the picture so the shortcuts stand out.</li>
 </ol>
 <p>Later, tap <strong>Wallpaper</strong> again for another photo, or tap its X to remove the wallpaper.</p>
-<p>Wayward keeps its own copy of the picture, inside the app, without the photo's location or camera details. It's only drawn on Wayward's own start page and never reaches a website.</p>
+<p>Wayward stores its own copy of the image inside the app without photo location or camera metadata. It is displayed only on Wayward's start page and never shared with websites.</p>
 <div class="shots"><figure><img src="../img/cust-wallpaper-set.webp" width="720" height="1600" loading="lazy" alt="Customize &gt; Start page with a wallpaper set: the Wallpaper row has an X to remove it, and Frosted glass has its switch"></figure><figure><img src="../img/home-wallpaper.webp" width="720" height="1600" loading="lazy" alt="A wallpaper behind the start page: your own picture, the words in whichever of dark or light reads on it"></figure></div>
-<p>If the photo won't work, Wayward says <strong>That picture can't be used. Try another one.</strong> or <strong>That picture is too big. Try a smaller one.</strong></p>
+<p>If the photo won't work, Wayward says <strong>Couldn't load that image. Try another one.</strong> or <strong>This image is too large. Choose a smaller one.</strong></p>
 <h2 id="how-many-shortcuts">How many shortcuts</h2>
 <p><strong>Shortcuts</strong> sets how many tiles the start page has: 4, 8 (by default), 12 or 16. Shortcuts you add yourself come first, then the sites you visit most. A private tab's start page shows its own shortcuts by the same number.</p>
 <div class="shots"><figure><img src="../img/cust-shortcuts-list.webp" width="720" height="1600" loading="lazy" alt="Customize &gt; Start page, Shortcuts: 4, 8, 12 or 16 tiles"></figure></div>
@@ -60,8 +60,9 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <ul>
 <li><strong>Logo</strong>: Wayward's globe and name.</li>
 <li><strong>Downloads, Ask AI and Private tab</strong>: three quick buttons for those. With the assistant off the bar, it's <strong>Downloads and Private tab</strong>.</li>
+<li><strong>Since you were away</strong>, only while <strong>Background activity</strong> is on in <strong>Settings</strong> &gt; <strong>Labs</strong>: changed watched pages, snoozed tabs and pages ready to read. If you changed the order before, it starts at the end. Drag it up if you want it higher. See <a href="../browsing/home-page.html#since-you-were-away">Since you were away</a>.</li>
 <li><strong>Shortcuts</strong>: the shortcuts you add yourself. Off, the private start page's own shortcuts are hidden too.</li>
-<li><strong>Most visited sites</strong>: tiles for the sites you visit most, from your history.</li>
+<li><strong>Most visited sites</strong>: tiles for the sites you visit most, from your history. If <strong>Lock Settings</strong> is on, they show only after you unlock History or Bookmarks. See <a href="../privacy-security/locks.html">locks</a>.</li>
 <li><strong>Ad blocking</strong>: how many ads and trackers Wayward blocked this week. In the Normal look it's the same switch as <strong>Ad and tracker counter</strong> in <strong>Settings</strong> &gt; <strong>Tabs and History</strong>.</li>
 <li><strong>Your tabs</strong>: your other open tabs, with <strong>All tabs</strong> to see them all.</li>
 </ul>
@@ -72,5 +73,5 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <h2 id="favicons">Favicons</h2>
 <p>At the end of the same screen, <strong>Show favicons</strong> shows each site's own icon (its favicon) on its shortcut instead of a letter. Wayward asks a site for its icon when you visit it, never from a private or locked tab. Clearing your history deletes the icons.</p>
 <h2 id="if-new-tabs-open-on-your-search-engine-s-page">If new tabs open on your search engine's page</h2>
-<p>All of this is about Wayward's own start page. If <strong>Settings</strong> &gt; <strong>Tabs and History</strong> &gt; <strong>New tabs open on</strong> is set to <strong>Search engine's page</strong>, new tabs and Home show your search engine's page instead, so none of these settings change what you see.</p><h2>More in Make it yours</h2><ul class="pages"><li><a href="theme-color-icon.html">Change the theme, color and app icon</a></li><li><a href="dark-mode.html">Turn on dark mode for Wayward and websites</a></li><li><a href="customize-bar.html">Change the bottom bar&#x27;s buttons</a></li><li><a href="customize-menu.html">Reorder or hide menu items</a></li><li><a href="customize-tabs-bar.html">Change the Tabs screen&#x27;s bar</a></li><li><a href="text-size.html">Make text bigger, or zoom any site</a></li><li><a href="languages.html">Change Wayward&#x27;s language, and the languages sites see</a></li></ul>
+<p>All of this is about Wayward's own start page. If <strong>Settings</strong> &gt; <strong>Tabs and History</strong> &gt; <strong>New tabs open on</strong> is set to <strong>Search engine's page</strong>, new tabs and Home show your search engine's page instead, so none of these settings change what you see.</p><h2>More in Make it yours</h2><ul class="pages"><li><a href="theme-color-icon.html">Change the theme, color and app icon</a></li><li><a href="dark-mode.html">Turn on dark mode for Wayward and websites</a></li><li><a href="customize-bar.html">Change the bottom bar&#x27;s buttons</a></li><li><a href="customize-menu.html">Reorder or hide menu items</a></li><li><a href="customize-tabs-bar.html">Change the Tabs screen&#x27;s bar</a></li><li><a href="text-size.html">Make text bigger, or zoom any site</a></li><li><a href="languages.html">Change Wayward&#x27;s language, and the languages sites see</a></li><li><a href="labs.html">Labs: explore experimental features</a></li></ul>
 </main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

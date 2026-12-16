@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Check a file before you upload it · Wayward help</title><link rel="canonical" href="https://waywardbrowser.com/help/upload-check"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/upload-check">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<style>
+:root{--bg:#fff;--fg:#15171a;--muted:#5b6270;--card:#f4f5f7;--line:#e3e5e9;--accent:#6c4dff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b0b12;--fg:#e9eaec;--muted:#9aa1ad;--card:#15151c;--line:#26262e;--accent:#9d8bff;color-scheme:dark}
+.theme{flex:none;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--fg);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme:hover,.theme:focus-visible{border-color:var(--accent);outline:none}.theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;gap:14px;padding:8px 0 24px;border-bottom:1px solid var(--line);margin-bottom:24px}
+header img{width:48px;height:48px;border-radius:12px}header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:20px}
+.brand{background:linear-gradient(90deg,#1e9bff,#6c4dff,#e6409b,#ff9a3c);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--muted);font-size:14px;text-decoration:none}
+a{color:var(--accent)}h1{line-height:1.2}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--card)}
+code{background:var(--card);padding:2px 5px;border-radius:5px;font-size:14px}
+.draft{background:#fff4e5;color:#7a4a00;border:1px solid #f5c98a;padding:12px 14px;border-radius:10px;margin-bottom:20px}
+:root[data-theme="dark"] .draft{background:#2a1f0e;color:#f5c98a;border-color:#5a4220}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 8px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.crumbs a{color:var(--muted)}.crumbs form{margin-left:auto}.kind{color:var(--muted);font-size:14px;margin-top:-8px}
+.shots{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0}.shots figure{margin:0;flex:0 1 300px;max-width:100%}
+.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.shot-missing{aspect-ratio:9/20;border:2px dashed var(--line);border-radius:14px;padding:16px;font-size:13px;color:var(--muted);overflow:hidden}
+.shot-missing b{display:block;color:var(--fg);margin-bottom:6px;word-break:break-all}
+ul.pages{padding-left:20px}ul.pages li{margin:4px 0}.cats{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.cats .card{margin:0}.cats h2{font-size:18px;margin:0 0 4px}.cats p{margin:0;color:var(--muted);font-size:14px}
+input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.crumbs input[type=search]{width:180px;padding:4px 8px;font-size:14px}#results{padding-left:20px}#results .muted{color:var(--muted);font-size:14px}
+</style></head>
+<body><main><header><img src="../../icon.png" alt=""><a href="../../index.html"><span class="brand">Wayward</span></a><nav><a href="../../index.html">Home</a><a href="../../help/index.html">Help</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a><a href="../../support.html">Support</a><a href="../../oss/">Open-source parts</a></nav><button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">Privacy &amp; security</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>Check a file before you upload it</h1><p class="kind">How-to</p><p>PDFs, Office documents, and videos can contain hidden metadata you don't see when viewing them, including your author name, company, comments, tracked changes, hidden sheets, or recording location. Any site you upload the file to receives all of it. <strong>Upload check</strong> inspects these details before upload and lets you strip supported metadata first. It is a free Labs feature; turn it on in <strong>Settings</strong> &gt; <strong>Labs</strong> &gt; <strong>Upload check</strong>.</p>
+<h2 id="what-happens-when-you-upload">What happens when you upload</h2>
+<ol>
+<li>On a page, tap the button to choose a file, and pick the file in Android's file screen.</li>
+<li>Wayward makes its own copy of the file and looks inside it. A big file can take a few seconds. While it does, the line <strong>Checking selected files…</strong> shows at the bottom of the page. Tap <strong>Cancel</strong> to stop, and the site gets nothing.</li>
+<li>If the file contains hidden metadata, the upload pauses and a sheet lists every item found under two headings with counts, such as <strong>Removed if you tap Remove and upload (3)</strong> and <strong>Stays in the file (2)</strong>, with each item labeled <strong>Removed</strong> or <strong>Stays</strong>. If more than 4 removable items are found, the sheet shows 4 with an expandable row for the rest.</li>
+<li>Choose an action using the buttons pinned at the bottom: <strong>Remove and upload</strong> sends a cleaned copy without the items marked <strong>Removed</strong>, <strong>Upload as is</strong> sends the original file unchanged, and <strong>Don't upload</strong> cancels the upload.</li>
+</ol>
+<p>If the file has no hidden metadata, it uploads normally with no prompt.</p>
+<p>Wayward modifies only its temporary copy; the original file on your device is never changed. When uploading multiple files, Wayward substitutes cleaned copies only after all selected files succeed. If you tap <strong>Cancel</strong> or a file cannot be cleaned, all files remain unchanged. If stripping fails after you tap <strong>Remove and upload</strong>, the sheet notes this above the buttons so you can either upload as is or cancel.</p>
+<h2 id="what-wayward-removes-and-what-stays">What Wayward removes, and what stays</h2>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Removed</th>
+<th>Stays</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Word, Excel, PowerPoint (docx, xlsx, pptx)</td>
+<td>Author, last saved by, company, dates, title and document properties, creating application, custom properties, embedded thumbnail, printer settings, author folder paths, mail merge data source, document IDs linking copies, contributor names (shared workbook users, pivot table refresh user), embedded photo locations, and comments with author names</td>
+<td>Tracked changes, hidden sheets, rows, columns, slides, and text, speaker notes, pivot table cached source data, external file links, external data connections, embedded files, macros</td>
+</tr>
+<tr>
+<td>OpenDocument (odt, ods, odp)</td>
+<td>Author, dates and document properties, creating application, embedded thumbnail, printer name, embedded photo locations, and comments</td>
+<td>Tracked changes, hidden sheets and slides, embedded files, macros</td>
+</tr>
+<tr>
+<td>PDF</td>
+<td>The author, title, program and dates, and the ID that links copies of the file</td>
+<td>Comments and highlights, attached files, scripts, filled-in form fields, and earlier versions of the file</td>
+</tr>
+<tr>
+<td>Old Word, Excel and PowerPoint files (doc, xls, ppt)</td>
+<td>Nothing</td>
+<td>The author, last saved by and company: Wayward shows them, but it can't change this old kind of file</td>
+</tr>
+<tr>
+<td>Videos (MP4, MOV, 3GP)</td>
+<td>Recording location, phone or camera model, embedded GPS track, and cover image</td>
+<td>Recording date (preserved, just like photo dates)</td>
+</tr>
+</tbody>
+</table>
+<p>A PDF that was saved more than once keeps its earlier versions inside it. Wayward shows how many times it was saved, but it can't take the earlier versions out. If a PDF keeps its details in a compressed part, Wayward marks them <strong>Stays</strong>.</p>
+<p>Wayward doesn't change a file with a digital signature, because any change breaks the signature. It can't look inside a file that has a password.</p>
+<p>To create a cleaned copy of a video, Wayward copies the original video and audio streams directly without re-encoding, so quality does not change. This requires free storage space equal to the video's size.</p>
+<h2 id="remove-metadata-marked-stays">Remove metadata marked Stays</h2>
+<p>Remove them in the app that made the file, then upload the file again:</p>
+<ul>
+<li>In Microsoft Word, Excel and PowerPoint: accept or reject the tracked changes, and delete hidden sheets or slides. The document inspector finds the rest (Check Document, or Inspect Document on Windows).</li>
+<li>In Google Docs, Sheets and Slides: accept or reject the suggestions, then download the file again.</li>
+<li>In LibreOffice: accept or reject the tracked changes, and turn on the option to remove personal information on saving in its security options.</li>
+<li>For a PDF with earlier versions: save it again as a new file in your PDF app, or print it to a new PDF.</li>
+</ul>
+<h2 id="private-tabs-and-guest-mode">Private tabs and guest mode</h2>
+<p>Upload check works the same in private tabs. Wayward deletes a private tab's copies when private browsing ends. Wayward keeps a guest's copies apart from yours, and deletes them when guest mode ends.</p>
+<p>Wayward deletes the copies it made for an upload at these times:</p>
+<ul>
+<li>when you tap <strong>Don't upload</strong></li>
+<li>when the page stops waiting for the file</li>
+<li>the next time Wayward starts</li>
+<li>with Emergency delete, <strong>Exit Wayward</strong> or <strong>Delete everything when Wayward closes</strong></li>
+</ul>
+<p>Wayward saves nothing about what Upload check found, and sends it nowhere.</p>
+<h2 id="photos">Photos</h2>
+<p>Photos have their own setting, <strong>Remove photo location and camera</strong> in <strong>Settings</strong> &gt; <strong>Shields &amp; Privacy</strong>. With Upload check on, a photo whose location Wayward can't remove shows on the same sheet, marked <strong>Stays</strong>. With Upload check off, the photo setting asks before you upload a video that says where it was recorded, as before. It also asks about a video it couldn't read to the end, because it couldn't check where that video was recorded.</p><h2>More in Privacy &amp; security</h2><ul class="pages"><li><a href="lock-it-down.html">Lock Wayward down</a></li><li><a href="shield-sheet.html">See what was blocked, and let a broken site through</a></li><li><a href="ad-blocking.html">Choose how much Wayward blocks</a></li><li><a href="block-pop-ups.html">Hide pop-ups and overlays on pages</a></li><li><a href="connection-settings.html">Secure connections, Secure DNS and the other privacy settings</a></li><li><a href="site-permissions.html">Camera, notifications and other site permissions</a></li><li><a href="private-tabs.html">Use private tabs</a></li><li><a href="spaces.html">Keep sign-ins apart with spaces</a></li><li><a href="locks.html">Lock a tab, your private tabs, a space or Downloads</a></li><li><a href="guest-mode.html">Hand your phone to a guest</a></li><li><a href="background-activity.html">Background activity: watched pages, snoozed tabs and more</a></li><li><a href="clear-data.html">Clear data, Shred a site, or delete everything</a></li></ul>
+</main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

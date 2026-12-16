@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Find a page in your history, or clear it · Wayward help</title><script defer src="../taps.js"></script>
+<title>Find a page in your history, or clear it · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/history"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/history">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
 <style>
@@ -39,7 +39,7 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <p>Visits are listed under day headings: <strong>Today</strong>, <strong>Yesterday</strong>, then the date. Tap one to open it.</p>
 <div class="shots"><figure><img src="../img/history-screen.webp" width="720" height="1600" loading="lazy" alt="History: visits under day headings, each with the site, the time and an X to delete it; the search field and the broom (Clear history) at the top"></figure></div>
 <h2 id="find-a-page">Find a page</h2>
-<p>Tap the search field at the top (<strong>Search history</strong>) and type part of a title or address. The list narrows as you type. When nothing fits it says <strong>Nothing matches.</strong></p>
+<p>Tap the search field at the top (<strong>Search history</strong>) and type part of a title or address. The list narrows as you type. When nothing fits it says <strong>No matching history.</strong></p>
 <div class="shots"><figure><img src="../img/history-search.webp" width="720" height="1600" loading="lazy" alt="Search history: the field narrows the list as you type"></figure></div>
 <h2 id="delete-pages-from-history">Delete pages from history</h2>
 <ul>
@@ -50,5 +50,54 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <p>To clear history together with cookies, cached files and more, use <strong>Clear browsing data</strong> instead. See <a href="../privacy-security/clear-data.html">clear data, Shred and Emergency delete</a>.</p>
 <h2 id="turn-history-off">Turn history off</h2>
 <p>Go to <strong>Settings</strong> &gt; <strong>Tabs and History</strong> and turn off <strong>History</strong>. Wayward then stops remembering pages. Each space has its own <strong>Save history</strong> switch too, and a locked space never adds to history (see <a href="../privacy-security/spaces.html">spaces</a>).</p>
-<div class="shots"><figure><img src="../img/tabsset-end.webp" width="720" height="1600" loading="lazy" alt="Tabs and History, the end: History, and &quot;Delete everything when Wayward closes&quot; with what goes and what stays"></figure></div><h2>More in Browsing</h2><ul class="pages"><li><a href="search-tabs-home.html">Search, keep a few tabs open, and find your way home</a></li><li><a href="address-bar.html">Search or go to an address</a></li><li><a href="copy-paste-share.html">Copy, paste or share a page&#x27;s address</a></li><li><a href="scan-qr.html">Scan a QR code</a></li><li><a href="search-settings.html">Change your search engine, and search one site directly</a></li><li><a href="tabs.html">Open, find and close tabs</a></li><li><a href="tab-menu.html">Pin, rename or pick several tabs</a></li><li><a href="tab-groups.html">Group your tabs</a></li><li><a href="home-page.html">Use the start page</a></li><li><a href="find-in-page.html">Find words on a page</a></li><li><a href="translate-page.html">Translate a page</a></li><li><a href="reader-view.html">Read an article without the clutter</a></li><li><a href="desktop-print-pdf.html">Desktop site, zoom, print and save as PDF</a></li><li><a href="long-press.html">Hold a link, picture or video for more</a></li><li><a href="page-dialogs.html">When a page asks you something</a></li><li><a href="bookmarks.html">Bookmarks, folders, import and export</a></li><li><a href="links-from-apps.html">Links from other apps, and link previews</a></li><li><a href="home-screen.html">The widget and home-screen shortcuts</a></li><li><a href="passwords.html">Sign in with your password manager</a></li></ul>
+<div class="shots"><figure><img src="../img/tabsset-end.webp" width="720" height="1600" loading="lazy" alt="Tabs and History, the end: History, and &quot;Delete everything when Wayward closes&quot; with what goes and what stays"></figure></div>
+<h2 id="search-the-words-of-pages-you-read-labs">Search the words of pages you read (Labs)</h2>
+<p><strong>Wayward remembers</strong> is a Labs feature. It is off until you turn it on in <strong>Settings</strong> &gt; <strong>Labs</strong>. While enabled, Wayward saves the text of articles you read in regular tabs so you can search their full text, not just page titles and URLs.</p>
+<p>What Wayward keeps:</p>
+<ul>
+<li>Only articles: pages that Reader view can show. Inboxes, search results and sign-in pages stay out. A page with a password, card or one-time code field stays out too, even if the field is in a frame inside the page.</li>
+<li>Only pages you read. The settings say when a page counts, below.</li>
+<li>The page's text, title, site, reading timestamp, and space. No images.</li>
+<li>The page's URL stripped of query parameters (<code>?</code>), fragments (<code>#</code>), and any embedded username or password.</li>
+<li>Nothing from private tabs, a guest's tabs, link previews, web app windows, locked tabs or a space with a lock.</li>
+<li>Nothing from a space or a phone with history turned off, and nothing from sites set to shred automatically.</li>
+<li>Nothing from your local network: a router, a printer, an intranet or a Tailscale machine.</li>
+</ul>
+<p>Wayward keeps the pages encrypted on your phone, in a file of their own. Nothing is sent anywhere.</p>
+<p>To search, open <strong>History</strong> and tap <strong>Wayward remembers</strong> at the top. Its search box always starts empty. Type in <strong>Search pages you've read</strong>. Each result shows its title, its site, when you read it and a few of its words, with the words you typed in bold. Tap a result to open the page.</p>
+<p>Before it has kept a page, the screen says how a page gets there with the <strong>What counts as read</strong> choice you picked. <strong>Change what counts as read</strong> opens the settings, below.</p>
+<div class="shots"><figure><img src="../img/remembers-empty.webp" width="720" height="1600" loading="lazy" alt="History &gt; Wayward remembers before it has kept a page (Labs &gt; Wayward remembers): the empty screen saying how a page gets there under the choice picked, and Change what counts as read"></figure></div>
+<p>You can also search from History's own search box. While the feature is on, History's matches come under <strong>In your history</strong>. Under them, <strong>In pages you've read</strong> shows up to 3 matching pages with a few of their words. <strong>Search all in Wayward remembers</strong> opens its screen with the same words.</p>
+<p>A result's <strong>⋮</strong> menu has <strong>Open</strong>, <strong>Delete</strong> and <strong>Never remember this site</strong>. If you tap <strong>Never remember this site</strong>, Wayward deletes the pages it kept from that site and keeps none from it again.</p>
+<p>To delete every page at once, open the <strong>⋮</strong> menu at the top and tap <strong>Delete all pages</strong>. It asks first. To find it from Settings, search for "delete all pages". The result opens <strong>Wayward remembers</strong>.</p>
+<p>Tap the gear at the top for the settings:</p>
+<p><strong>What counts as read</strong> has three choices:</p>
+<ul>
+<li><strong>After about 20 seconds</strong>: an article about 20 seconds on screen, or once you scroll down it. This is the choice until you change it.</li>
+<li><strong>Every page you open</strong>: every article you open in a regular tab, once it is on screen.</li>
+<li><strong>Only pages you mark</strong>: only the articles you mark. Open the <strong>⋮</strong> menu on the page and tap <strong>Remember this page</strong>.</li>
+</ul>
+<p><strong>When the assistant searches</strong> has three choices:</p>
+<ul>
+<li><strong>A card each time</strong>: after each search, a card shows the pages it found. They go to your AI provider only if you tap <strong>Share</strong>. This is the choice until you change it.</li>
+<li><strong>One card per chat</strong>: the first search in a chat shows the card. After you tap <strong>Share</strong>, the rest of that chat searches without asking.</li>
+<li><strong>Only when your message asks</strong>: the assistant searches, and sends the pages without a card, only when your message has the words "search what I've read" at its start or at the start of a sentence, like "Search what I've read about kohlrabi". Other wording, such as "What did I read about kohlrabi?", doesn't search. Words Wayward put in the box for you, like an Explain's text, don't count, and if you change or delete them before you send, nothing in that message counts. Case and punctuation don't matter. In another language, use the words the setting shows; the English words always work too.</li>
+</ul>
+<p>The other settings:</p>
+<ul>
+<li><strong>Pause</strong>: Wayward keeps no new pages while it is on.</li>
+<li><strong>Keep pages for</strong>: <strong>7 days</strong>, <strong>30 days</strong>, <strong>90 days</strong> or <strong>Until you delete them</strong>. It is <strong>30 days</strong> until you change it. Wayward deletes a page when this time has passed since you last read it.</li>
+<li><strong>Sites never remembered</strong>: the sites you added. Tap the X beside a site to remove it.</li>
+<li><strong>Delete all pages</strong>: deletes every page Wayward remembers. If the assistant's chat was given words from these pages, Wayward deletes the chat too. You can't undo this.</li>
+</ul>
+<p>Wayward also deletes the pages it remembers when you delete history:</p>
+<ul>
+<li>If you delete one visit, Wayward deletes that page.</li>
+<li>If you clear the last hour, today or the last 7 days, Wayward deletes the pages you read in that time.</li>
+<li>If you clear all history, Wayward deletes every remembered page. This includes <strong>Clear browsing data</strong> with <strong>History</strong> selected, <strong>Emergency delete</strong>, <strong>Exit Wayward</strong>, and <strong>Delete everything when Wayward closes</strong>.</li>
+<li>If you shred a site, Wayward deletes that site's pages. If you delete a space, Wayward deletes that space's pages.</li>
+</ul>
+<p>The assistant can search these pages too, if you ask it about something you read. With <strong>A card each time</strong>, a card shows the words it searched for and the pages it found after each search. Wayward sends nothing to your AI provider until you tap <strong>Share</strong>. The other two choices ask less, as above. Only each page's title, site, address, day and a few of its words go, never the whole page. After you share, that chat can't use external tools until you start a new chat.</p>
+<p><strong>Never remember this site</strong> deletes the assistant's chat too if it was given words from any remembered page. Deleting one page, and pages that expire, leave the chat as it is.</p>
+<p>If you turn the feature off, Wayward keeps no new pages. While pages are still kept, <strong>Wayward remembers</strong> stays in <strong>History</strong>, so you can search and delete them. The pages stay until they expire or you clear history. No backup holds these pages.</p><h2>More in Browsing</h2><ul class="pages"><li><a href="search-tabs-home.html">Search, keep a few tabs open, and find your way home</a></li><li><a href="address-bar.html">Search or go to an address</a></li><li><a href="copy-paste-share.html">Copy, paste or share a page&#x27;s address</a></li><li><a href="scan-qr.html">Scan a QR code</a></li><li><a href="search-settings.html">Change your search engine, and search one site directly</a></li><li><a href="tabs.html">Open, find and close tabs</a></li><li><a href="tab-menu.html">Pin, rename, or select multiple tabs</a></li><li><a href="tab-groups.html">Group your tabs</a></li><li><a href="home-page.html">Use the start page</a></li><li><a href="find-in-page.html">Find words on a page</a></li><li><a href="translate-page.html">Translate a page</a></li><li><a href="reader-view.html">Read an article without the clutter</a></li><li><a href="desktop-print-pdf.html">Desktop site, zoom, print and save as PDF</a></li><li><a href="long-press.html">Hold a link, image, or video for more</a></li><li><a href="page-dialogs.html">When a page asks you something</a></li><li><a href="bookmarks.html">Bookmarks, folders, import and export</a></li><li><a href="collections.html">Collections: save pages for offline reading</a></li><li><a href="links-from-apps.html">Links from other apps, and link previews</a></li><li><a href="home-screen.html">The widget and home-screen shortcuts</a></li><li><a href="passwords.html">Sign in with your password manager</a></li></ul>
 </main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

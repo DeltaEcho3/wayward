@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>What Wayward&#x27;s messages mean · Wayward help</title><script defer src="../taps.js"></script>
+<title>What Wayward&#x27;s messages mean · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/messages"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/messages">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
 <style>
@@ -35,96 +35,93 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <body><main><header><img src="../../icon.png" alt=""><a href="../../index.html"><span class="brand">Wayward</span></a><nav><a href="../../index.html">Home</a><a href="../../help/index.html">Help</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a><a href="../../support.html">Support</a><a href="../../oss/">Open-source parts</a></nav><button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
 <div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">Troubleshooting &amp; support</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>What Wayward&#x27;s messages mean</h1><p class="kind">How-to</p><p>Find the message you saw to learn what it means and what you can do next. Messages are grouped by where you meet them; use your browser's find, or the help's search, to look one up.</p>
 <h2 id="when-a-page-won-t-open">When a page won't open</h2>
-<p>Instead of the page, Wayward shows what went wrong in a line of plain words, the address under it, and small under that the error's two numbers, such as <strong>Error 3/147.</strong>, which help if you send us feedback. <strong>Try again</strong> loads the page again. The bars stay, so you can go back or try another address.</p>
+<p>Instead of the page, Wayward shows what went wrong in a line of plain words, the address under it, and small under that the error's two numbers, such as <strong>Error 3/147.</strong>, which help if you send us feedback. <strong>Try again</strong> loads the page again, and <strong>Home</strong> opens your start page. The bars stay, so you can go back or try another address.</p>
 <p>If the connection to a site breaks as a page loads (the error numbers 3/147 or 3/35), Wayward quietly tries once more a moment later, and shows the message only if that fails too. It doesn't for a page a form sends, such as a sign-in or an order sent by a button, and that page's message has no <strong>Try again</strong>: go back and send the form again yourself if you mean to.</p>
 <ul>
 <li><strong>Site not found</strong>: "Check the address, or your connection." The name may be misspelled, or you may be offline.</li>
 <li><strong>You're offline</strong>: "Check your connection and try again." Turn on Wi-Fi or mobile data.</li>
 <li><strong>The site took too long to respond</strong>: the site is slow or down. Try again in a moment.</li>
 <li><strong>The site refused the connection</strong>: the site may be down, or this network (at work or school, say) blocks it.</li>
-<li><strong>Can't open this page</strong>, "The connection to the site was cut before the page loaded.": the connection broke, and trying once more didn't help. Tap <strong>Try again</strong>, or check your connection.</li>
-<li><strong>Secure connection failed</strong>: "A secure connection to the site couldn't be made." The site or the network you're on (at work or school, say) may be the cause.</li>
+<li><strong>Can't open this page</strong>, "The connection was interrupted before the page finished loading.": the connection broke, and trying once more didn't help. Tap <strong>Try again</strong>, or check your connection.</li>
+<li><strong>Secure connection failed</strong>: "Wayward couldn't establish a secure connection to this site. The issue may be with the site or your network." The network may be one at work or school, say.</li>
 <li><strong>Can't open this page</strong> with only the error numbers: something else went wrong. If it keeps happening on one site, send us feedback with the numbers.</li>
 <li><strong>This site doesn't support a secure connection</strong>: <strong>HTTPS-only</strong> (on by default) only loads pages over secure connections, and this site doesn't have one. <strong>Open anyway (not secure)</strong> opens just that site, in that tab (HTTPS-only is back on once you leave it), but the network you're on could see or change what you send and receive there. Avoid typing passwords or card numbers on it.</li>
-<li><strong>Connection isn't secure</strong>: the site's security certificate couldn't be checked, so Wayward didn't open it. The address bar shows a globe instead of a lock (TalkBack reads it as <strong>Not secure</strong>). Someone could be reading or changing what you send. Only use <strong>Open anyway (not secure)</strong> if you trust the connection, like your own home router's page.</li>
+<li><strong>Connection isn't secure</strong>: the site's security certificate couldn't be checked, so Wayward didn't open it. The address bar shows a globe instead of a lock (TalkBack reads it as <strong>Not secure</strong>). Someone could be reading or changing what you send. Only use <strong>Open anyway (not secure)</strong> if you trust the connection, like your own home router's page. <strong>Go back</strong> takes you to the page you were on before, when there is one.</li>
 </ul>
 <div class="shots"><figure><img src="../img/states-error-host.webp" width="720" height="1600" loading="lazy" alt="Error page &quot;Site not found&quot;: &quot;Check the address, or your connection.&quot;"></figure></div>
 <p>More help: <a href="site-broken.html">Fix a site that looks broken or won't work</a>.</p>
 <h2 id="empty-screens">Empty screens</h2>
 <ul>
 <li><strong>No downloads yet</strong>: you haven't downloaded anything. On a page with a video you can save, tap the floating download button, the download tab on the address bar, or <strong>Download video</strong> in the <strong>⋮</strong> menu (whichever <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Download button</strong> shows), or hold a picture to download it. A link you share to Wayward from another app opens its page, so you can save from there.</li>
-<li><strong>No tabs</strong>, <strong>No tabs match.</strong>, <strong>No private tabs. Tap + to open one.</strong>: nothing to show on the Tabs screen, or nothing matches your search.</li>
-<li><strong>No groups yet. Long-press a tab to add it to a group.</strong>: the Groups view before you've made one.</li>
+<li><strong>No tabs</strong>, <strong>No matching tabs.</strong>, <strong>No private tabs. Tap + to open one.</strong>: nothing to show on the Tabs screen, or nothing matches your search.</li>
+<li><strong>No groups yet. Hold a tab to add it to a group.</strong>: the Groups view before you've made one.</li>
 <li><strong>No bookmarks yet. Open the menu on a page and tap Bookmark.</strong> and <strong>This folder is empty.</strong>: nothing saved there yet.</li>
-<li><strong>No history yet. Pages you visit in tabs show up here; private tabs never add to it.</strong>: nothing visited yet, or it was cleared.</li>
-<li><strong>History is off. Turn it on in Settings &gt; Tabs and History to remember pages you visit in tabs that aren't private.</strong>: you turned off <strong>History</strong>.</li>
-<li><strong>Sites you visit often show up here.</strong>: the start page before you've browsed much.</li>
+<li><strong>No history yet. Pages visited in regular tabs appear here; private tabs are never recorded.</strong>: nothing visited yet, or it was cleared.</li>
+<li><strong>History is off. Turn it on in Settings &gt; Tabs and History to record pages visited in regular tabs.</strong>: you turned off <strong>History</strong>.</li>
+<li><strong>Frequently visited sites appear here.</strong>: the start page before you've browsed much.</li>
 <li><strong>No sites yet</strong>: in <strong>Site permissions</strong>, under <strong>Notifications</strong>, <strong>Protected video</strong>, <strong>Location</strong>, <strong>Camera</strong> or <strong>Microphone</strong>, when no answer of that kind is remembered. Answers for <strong>Only this time</strong>, answers from private tabs and answers that have ended aren't listed.</li>
 <li><strong>Ad blocking is on</strong>: the start page's counter before anything was blocked this week.</li>
 </ul>
-<div class="shots"><figure><img src="../img/states-tabs-no-match.webp" width="720" height="1600" loading="lazy" alt="Search your tabs with nothing found: &quot;No tabs match.&quot;"></figure></div>
+<div class="shots"><figure><img src="../img/states-tabs-no-match.webp" width="720" height="1600" loading="lazy" alt="Search your tabs with nothing found: &quot;No matching tabs.&quot;"></figure></div>
 <h2 id="while-you-browse">While you browse</h2>
 <ul>
-<li><strong>Stopped more dialogs from this page.</strong>: the page kept popping up messages, so after three in a row Wayward stopped it.</li>
+<li><strong>Blocked additional dialogs from this page.</strong>: the page kept popping up messages, so after three in a row Wayward stopped it.</li>
 <li><strong>This image is part of the page and can't be saved on its own</strong>: when you hold a picture the page draws itself, there's no picture file to save, copy or share.</li>
-<li><strong>Couldn't get the image</strong>, <strong>The site refused it (HTTP ...)</strong> with the site's error number, <strong>The site didn't send an image</strong>, <strong>The site sent an empty file</strong>, <strong>The site didn't answer</strong>, <strong>The file is too big (over ...)</strong> with the largest size allowed: copying, sharing or downloading a picture or a link's file didn't work, and why. Try again, or open the picture in a new tab first.</li>
+<li><strong>Couldn't load image</strong>, <strong>The site refused the request (HTTP ...)</strong> with the HTTP status code, <strong>The site didn't send an image</strong>, <strong>The site sent an empty file</strong>, <strong>The site didn't respond</strong>, <strong>The file is too large (over ...)</strong> with the maximum size allowed: explains why copying, sharing, or downloading an image or linked file failed. Try again, or open the image in a new tab first.</li>
 <li><strong>The private tab closed before the image arrived</strong>: you closed the private tab while its picture was still coming.</li>
-<li><strong>No app on your phone opens this link</strong> or <strong>No app on this phone can open that link</strong>: a link meant for an app, and you don't have that app.</li>
-<li><strong>To get this site's notifications, turn on notifications for Wayward in your phone's settings.</strong>: you allowed the site, but Android has Wayward's notifications turned off. Turn them on in your phone's settings for Wayward.</li>
+<li><strong>No app on your device can open this link</strong> or <strong>No app on this phone can open that link</strong>: a link targets an external app that isn't installed on your device.</li>
+<li><strong>To receive notifications from this site, enable notifications for Wayward in Android settings.</strong>: you allowed the site, but Android has Wayward's notifications turned off. Turn them on in your phone's settings for Wayward.</li>
 <li><strong>Blocked by uBlock Origin. Loading its settings…</strong> and <strong>Loading uBlock Origin's lists…</strong>: right after Wayward starts, the ad blocker takes a few seconds to get ready. Open the screen again in a moment.</li>
 <li><strong>uBlock Origin: ...</strong> followed by a message: the ad blocker couldn't make a change you asked for. Try again.</li>
 </ul>
-<div class="shots"><figure><img src="../img/states-notifications-off.webp" width="720" height="1600" loading="lazy" alt="A site allowed to notify while Android has Wayward&#x27;s notifications off: the toast &quot;To get this site&#x27;s notifications, turn on notifications for Wayward in your phone&#x27;s settings.&quot;"></figure></div>
+<div class="shots"><figure><img src="../img/states-notifications-off.webp" width="720" height="1600" loading="lazy" alt="A site allowed to notify while Android has Wayward&#x27;s notifications off: the toast &quot;To receive notifications from this site, enable notifications for Wayward in Android settings.&quot;"></figure></div>
 <h2 id="the-start-page-and-the-menu">The start page and the menu</h2>
 <ul>
 <li><strong>Added to the start page</strong>, <strong>That page is already on the start page</strong>: what happened when you added a shortcut.</li>
-<li><strong>Start page full. Remove one, or choose more in Customize &gt; Start page.</strong> or <strong>Start page full. Remove a shortcut first.</strong>: every tile is taken. Remove one, or pick more tiles in <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Start page</strong> &gt; <strong>Shortcuts</strong> (up to 16).</li>
-<li><strong>Already added, but hidden. Choose more in Customize &gt; Start page.</strong> and <strong>Not added. Some are hidden: choose more in Customize &gt; Start page.</strong>: you have more shortcuts than tiles. Choose more tiles in <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Start page</strong>.</li>
-<li><strong>This phone's home screen doesn't take shortcuts</strong> and <strong>Already on your home screen: name and icon updated</strong>: see <a href="../getting-started/the-menu.html#if-something-doesn-t-work">Find your way around the menu</a>.</li>
-<li><strong>This page couldn't be saved as a PDF</strong>, <strong>This page can't be printed right now</strong> and <strong>Android's print service isn't available here</strong>: see the same page.</li>
+<li><strong>Start page is full. Remove a shortcut or increase the limit in Customize &gt; Start page.</strong> or <strong>Start page full. Remove a shortcut first.</strong>: every tile is taken. Remove one, or pick more tiles in <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Start page</strong> &gt; <strong>Shortcuts</strong> (up to 16).</li>
+<li><strong>Already saved, but hidden by your shortcut limit. Increase it in Customize &gt; Start page.</strong> and <strong>Not added because some shortcuts are hidden. Increase the limit in Customize &gt; Start page.</strong>: you have more shortcuts than tiles. Choose more tiles in <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Start page</strong>.</li>
+<li><strong>Your home screen doesn't support adding shortcuts</strong> and <strong>Already on your home screen: name and icon updated</strong>: see <a href="../getting-started/the-menu.html#if-something-doesn-t-work">Find your way around the menu</a>.</li>
+<li><strong>This page couldn't be saved as a PDF</strong>, <strong>This page can't be printed right now</strong>, and <strong>Android's print service isn't available on this device</strong>: see the same page.</li>
 </ul>
 <h2 id="translating">Translating</h2>
 <ul>
-<li><strong>This phone can't run the translator.</strong>: translation needs something this phone doesn't have.</li>
-<li><strong>The language files didn't download. Check your connection and try again.</strong>: each language downloads the first time; that download didn't finish.</li>
-<li><strong>The translator doesn't have this language yet.</strong>: that language can't be translated yet.</li>
+<li><strong>On-device translation isn't supported on this device.</strong>: translation needs something this phone doesn't have.</li>
+<li><strong>Couldn't download language files. Check your connection and try again.</strong>: each language downloads the first time; that download didn't finish.</li>
+<li><strong>This language isn't supported for translation yet.</strong>: that language can't be translated yet.</li>
 <li><strong>This page couldn't be translated.</strong>: something else went wrong; reload and try again.</li>
 </ul>
 <h2 id="locks-and-spaces">Locks and spaces</h2>
 <ul>
-<li><strong>Set a screen lock on your phone first</strong>, <strong>Set a screen lock on your phone first to use this.</strong> or <strong>Needs a screen lock on your phone (Settings &gt; Security).</strong>: Wayward's locks use your phone's own fingerprint, face or PIN, so they need a screen lock set in your phone's settings first.</li>
-<li><strong>That's as many spaces as Wayward keeps. Delete one to make another.</strong>: you have 12 spaces, Main included, which is the most Wayward keeps.</li>
+<li><strong>Set a screen lock on your phone first</strong> or <strong>Requires a screen lock in Android settings.</strong>: Wayward's locks use your phone's own fingerprint, face, or PIN, so they need a screen lock set in your phone's settings first.</li>
+<li><strong>You've reached the maximum number of spaces. Delete one to create another.</strong>: you have 12 spaces, Main included, which is the most Wayward keeps.</li>
 </ul>
 <h2 id="bookmarks-settings-files-and-pictures">Bookmarks, settings files and pictures</h2>
 <ul>
-<li><strong>Your bookmarks couldn't be opened after a problem with this phone's key storage, so a new list was started.</strong>: your bookmarks are kept encrypted with a key held in your phone's secure key storage, and that key was lost or no longer opens them. Wayward keeps the old list on your phone and starts a new one. If the key works again while the new list is still empty, your old bookmarks come back by themselves. If you saved your bookmarks to a file, you can import it.</li>
-<li><strong>Couldn't save the bookmark just now. Try again in a moment.</strong>: your phone's key storage didn't answer in time. Try again.</li>
-<li>Bookmark and settings files: see <a href="../getting-started/bring-your-things.html">Bring your bookmarks and settings</a> for <strong>No bookmarks found in that file.</strong>, <strong>That file is too big to import.</strong>, <strong>That isn't a Wayward settings file.</strong>, <strong>Couldn't read or save the file.</strong> and the rest.</li>
-<li>Wallpaper: <strong>That picture can't be used. Try another one.</strong> or <strong>That picture is too big. Try a smaller one.</strong> Pick another photo.</li>
+<li><strong>Wayward couldn't decrypt your bookmarks due to an Android Keystore issue, so a new list was created.</strong>: your bookmarks are kept encrypted with a key held in your phone's secure key storage, and that key was lost or no longer opens them. Wayward keeps the old list on your phone and starts a new one. If the key works again while the new list is still empty, your old bookmarks come back by themselves. If you saved your bookmarks to a file, you can import it.</li>
+<li><strong>Couldn't save bookmark right now. Try again in a moment.</strong>: your phone's key storage didn't answer in time. Try again.</li>
+<li>Bookmark and settings files: see <a href="../getting-started/bring-your-things.html">Bring your bookmarks and settings</a> for <strong>No bookmarks found in that file.</strong>, <strong>This file exceeds the 10 MB import limit.</strong>, <strong>That isn't a Wayward settings file.</strong>, <strong>Couldn't read or save the file.</strong> and the rest.</li>
+<li>Wallpaper: <strong>Couldn't load that image. Try another one.</strong> or <strong>This image is too large. Choose a smaller one.</strong> Pick another photo.</li>
 </ul>
 <h2 id="downloads">Downloads</h2>
-<p>What a failed download's message means is in <a href="download-fails.html">When a download fails</a>, including <strong>Not saved: it's an app file. Tap its link to download it.</strong>, and the message from the one site Wayward can't download from. While a download moves along, its row can also say:</p>
+<p>What a failed download's message means is in <a href="download-fails.html">When a download fails</a>, including <strong>Blocked: app installer file. Tap its link directly to download.</strong>, and the message from the one site Wayward can't download from. While a download moves along, its row can also say:</p>
 <ul>
 <li><strong>Preparing…</strong>, <strong>Checking…</strong> or <strong>Moving…</strong>: getting the file ready, or moving it, which takes a moment for big files and slow folders.</li>
-<li><strong>Cancelled</strong>: you cancelled it.</li>
+<li><strong>Canceled</strong>: you canceled it.</li>
 <li><strong>File missing</strong>: the file was deleted or moved outside Wayward, so only its row is left. Delete the row, or download it again.</li>
-<li><strong>No app on your phone opens this file</strong>: you have no app for this kind of file. Install one that opens it, or share the file to an app that does.</li>
+<li><strong>No app on your device can open this file</strong>: no installed app handles this file type. Install a compatible app, or share the file to an app that supports it.</li>
 </ul>
 <p>Moving downloads:</p>
 <ul>
 <li><strong>Moved to the folder</strong>, <strong>Moved 3 downloads to the folder</strong>, <strong>Moved into Wayward, behind the downloads lock</strong>: done.</li>
-<li><strong>Moved 2 of 3; the rest couldn't be written there</strong>: the folder ran out of space, or wouldn't take some files. Free some space or pick another folder.</li>
-<li><strong>Already moving</strong>, <strong>Couldn't move it</strong>, <strong>Couldn't use that folder</strong>: try again, or pick another folder.</li>
-<li><strong>This phone has no folder picker</strong>: your phone has no app for picking folders, so downloads stay inside Wayward.</li>
+<li><strong>Moved 2 of 3; remaining files couldn't be written to the folder</strong>: the folder ran out of space, or wouldn't take some files. Free some space or pick another folder.</li>
+<li><strong>Already moving</strong>, <strong>Couldn't move file</strong>, <strong>Couldn't use that folder</strong>: try again, or choose another folder.</li>
+<li><strong>No folder picker is available on this device</strong>: your device has no system folder picker app, so downloads stay inside Wayward.</li>
 <li><strong>Removed from the list. The file is still in your folder.</strong>: you removed a download kept in your phone's folder from the list; the file itself is still there.</li>
 </ul>
-<h2 id="premium">Premium</h2>
-<p><strong>Connecting to Google Play. Try again in a moment.</strong>, <strong>Google Play isn't offering Premium to this account right now.</strong>, <strong>Purchase pending…</strong> and <strong>Checking with Google Play…</strong>: see <a href="../premium/unlock-or-restore.html#if-it-doesn-t-work">Unlock Premium, or get it back</a>.</p>
 <h2 id="the-ai-assistant">The AI assistant</h2>
 <p>Before it can answer:</p>
 <ul>
-<li><strong>The AI assistant is part of Wayward Premium.</strong>: see <a href="../premium/unlock-or-restore.html">Premium</a>.</li>
-<li><strong>Turn on the AI assistant in Settings &gt; AI assistant first.</strong>, <strong>Pick an AI provider in Settings &gt; AI assistant first.</strong>, <strong>Add your OpenRouter key in Settings &gt; AI assistant first.</strong>: finish setting it up in <strong>Settings</strong> &gt; <strong>AI assistant</strong>.</li>
+<li><strong>Turn on the AI assistant in Settings &gt; AI assistant first.</strong>, <strong>Choose an AI provider in Settings &gt; AI assistant first.</strong>, <strong>Add your OpenRouter API key in Settings &gt; AI assistant first.</strong>: finish setting it up in <strong>Settings</strong> &gt; <strong>AI assistant</strong>.</li>
 <li><strong>This tab is locked. Unlock it first.</strong>, <strong>This chat is locked. Unlock it first.</strong>: unlock it with your fingerprint, face or PIN first.</li>
 <li><strong>The preview was closed.</strong>: the link preview it was reading closed.</li>
 </ul>
@@ -134,13 +131,16 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 </ul>
 <p>From your AI provider, in the chat:</p>
 <ul>
-<li><strong>OpenRouter rejected the key. Reconnect it in Settings &gt; AI assistant.</strong> or <strong>Anthropic rejected the key. Check it in Settings &gt; AI assistant.</strong>: the key is wrong, or was revoked. Add it again.</li>
+<li><strong>OpenRouter rejected your API key. Reconnect in Settings &gt; AI assistant.</strong> or <strong>Anthropic rejected your API key. Check it in Settings &gt; AI assistant.</strong>: the key is wrong, or was revoked. Add it again.</li>
 <li><strong>Your OpenAI account is out of credits.</strong>: add credit with your provider.</li>
-<li><strong>Too many requests, or your xAI account reached a limit. Try again in a moment, or check your account.</strong>: wait a little, or check your provider account's limits.</li>
+<li><strong>Rate limit reached for your xAI account. Try again shortly, or check your account limits.</strong>: wait a little, or check your provider account's limits.</li>
 <li><strong>OpenRouter is busy right now. Try again in a moment.</strong>: the provider is overloaded.</li>
+<li><strong>The response from Anthropic was cut off before completing, so Wayward took no action. Try again.</strong>: the reply stopped before it ended. The connection was lost, or the model reached its longest answer. Wayward doesn't do any step from a reply like this, so nothing on the page changed. Send your message again.</li>
+<li><strong>Wayward couldn't read the response from OpenAI, so no action was taken. Try again.</strong>: what came back wasn't a reply Wayward knows, like a network's error page. Send your message again.</li>
+<li><strong>The response from OpenRouter exceeded Wayward's size limit, so no action was taken.</strong>: the reply was over 8 MB. A usual reply is far smaller.</li>
 <li><strong>AI request failed: ...</strong> with the provider's own words: something else went wrong at the provider.</li>
 <li><strong>The AI provider or model changed, so this message starts a new conversation.</strong>: you switched provider or model, so the assistant starts fresh.</li>
-<li><strong>Your last chat is too big to open right now. It stays on your phone until you tap New chat, and nothing new is kept until then.</strong>: Wayward tries to open it again the next time it starts. You can still chat meanwhile, but nothing new is kept. <strong>New chat</strong> deletes the old chat for good, and it can't be saved to a file first.</li>
+<li><strong>Your previous chat is too large to load right now. It stays saved on your device until you tap New chat, and new messages won't be saved until then.</strong>: Wayward tries to open it again the next time it starts. You can still chat meanwhile, but nothing new is kept. <strong>New chat</strong> deletes the old chat for good, and it can't be saved to a file first.</li>
 </ul>
 <p>Setting up the key:</p>
 <ul>
@@ -149,17 +149,17 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 </ul>
 <p>Saving chats and tasks:</p>
 <ul>
-<li><strong>Chat saved. The copy isn't encrypted.</strong>, <strong>Chat saved and encrypted. To read it, use Open saved chat in the assistant's menu.</strong>, <strong>Encrypting the chat…</strong>: what happened when you saved the chat to a file.</li>
-<li><strong>1 chat saved and encrypted</strong>, <strong>There's no kept chat to save.</strong>: what happened when you tapped <strong>Save chat</strong> in <strong>Settings</strong> &gt; <strong>Backup</strong>. With no kept chat, there's nothing to save yet.</li>
+<li><strong>Chat saved as plain text (unencrypted).</strong>, <strong>Chat saved and encrypted. To read it, use Open saved chat in the assistant's menu.</strong>, <strong>Encrypting chat…</strong>: status messages when exporting a chat to a file.</li>
+<li><strong>1 chat saved and encrypted</strong>, <strong>No chat to save yet.</strong>: what happened when you tapped <strong>Save chat</strong> in <strong>Settings</strong> &gt; <strong>Backup</strong>. With no kept chat, there's nothing to save yet.</li>
 <li><strong>Use at least 12 characters.</strong>, <strong>The passwords don't match.</strong>: the password for an encrypted chat needs 12 or more characters, typed the same twice.</li>
-<li><strong>That password doesn't open this file, or the file is damaged.</strong>, <strong>This isn't an encrypted Wayward chat.</strong>, <strong>This chat was saved by a newer Wayward. Update Wayward to open it.</strong>, <strong>This file is too big to open right now.</strong>: opening a saved chat didn't work, and why.</li>
-<li><strong>This chat used a locked tab or locked Downloads, so it can't be saved to a file.</strong>: to keep what was locked private, that chat stays in Wayward.</li>
-<li><strong>Saved. It's in the assistant's panel and in Settings &gt; AI assistant.</strong>, <strong>Give it a name and something to ask.</strong>, <strong>Too long to save. Keep it under 2000 characters.</strong>, <strong>You have 50 saved tasks, the most Wayward keeps. Delete one first.</strong>, <strong>That saved task was deleted</strong>, <strong>Saved tasks can't be read right now. Try again after restarting Wayward.</strong>: what happened with a saved task.</li>
+<li><strong>Incorrect password, or the file is damaged.</strong>, <strong>This isn't an encrypted Wayward chat.</strong>, <strong>This chat was saved by a newer version of Wayward. Update Wayward to open it.</strong>, <strong>This file is too large to open right now.</strong>: explains why opening a saved chat failed.</li>
+<li><strong>This chat used a locked environment so it can't be saved to a file.</strong>: to keep what was locked private, that chat stays in Wayward.</li>
+<li><strong>Saved. It's in the assistant's panel and in Settings &gt; AI assistant.</strong>, <strong>Enter a name and prompt for this task.</strong>, <strong>Too long to save. Keep it under 2000 characters.</strong>, <strong>You've reached the limit of 50 saved tasks. Delete one to add another.</strong>, <strong>That saved task was deleted</strong>, <strong>Saved tasks can't be read right now. Try again after restarting Wayward.</strong>: what happened with a saved task.</li>
 </ul>
 <p>For more, see <a href="../ai-assistant/set-up.html">Set up the assistant with your own key</a>, <a href="../ai-assistant/save-chat.html">Save, open or delete a chat</a> and <a href="../ai-assistant/saved-tasks.html">Receipts and saved tasks</a>.</p>
 <h2 id="phone-settings-wayward-opens-for-you">Phone settings Wayward opens for you</h2>
 <ul>
-<li><strong>Look for Passwords or Autofill in your phone's settings</strong>, <strong>Look for Default apps in your phone's settings</strong>: your phone doesn't have the page Wayward tried to open, so it opened your phone's main settings instead. Find the setting there.</li>
+<li><strong>Look for Passwords or Autofill in Android settings</strong>, <strong>Look for Default apps in Android settings</strong>: your phone doesn't have the page Wayward tried to open, so it opened your phone's main settings instead. Find the setting there.</li>
 <li><strong>Couldn't open your phone's settings</strong>: open your phone's Settings app yourself.</li>
 </ul>
 <h2 id="quick-confirmations">Quick confirmations</h2>

@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Clear data, Shred a site, or delete everything · Wayward help</title><script defer src="../taps.js"></script>
+<title>Clear data, Shred a site, or delete everything · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/clear-data"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/clear-data">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
 <style>
@@ -33,35 +33,108 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 .crumbs input[type=search]{width:180px;padding:4px 8px;font-size:14px}#results{padding-left:20px}#results .muted{color:var(--muted);font-size:14px}
 </style></head>
 <body><main><header><img src="../../icon.png" alt=""><a href="../../index.html"><span class="brand">Wayward</span></a><nav><a href="../../index.html">Home</a><a href="../../help/index.html">Help</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a><a href="../../support.html">Support</a><a href="../../oss/">Open-source parts</a></nav><button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
-<div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">Privacy &amp; security</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>Clear data, Shred a site, or delete everything</h1><p class="kind">How-to</p><p>Choose from five ways to remove browsing data. You can clear one site or everything. Bookmarks, downloads, saved tasks and your settings are never touched by any of them, with one exception: the three ways of deleting everything (Emergency delete, <strong>Exit Wayward</strong> and <strong>Delete everything when Wayward closes</strong>) also delete the sites you set to shred automatically, keep light or always share with the assistant, because those lists name sites.</p>
+<div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">Privacy &amp; security</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>Clear data, Shred a site, or delete everything</h1><p class="kind">How-to</p><p>Choose from five ways to remove browsing data, from a single site to everything. None of them touch your bookmarks or downloads, and only clearing assistant data (which is separate) can delete saved tasks (see below). The three full wipes (Emergency delete, <strong>Exit Wayward</strong>, and <strong>Delete everything when Wayward closes</strong>) go further than browsing data: they also delete the assistant's chat, your AI provider API keys, and connected external tools, as well as your per-site lists (auto-shred, keep light, always share) and hidden page elements (Clean up this page), because those lists store site names. Each section below details exactly what is deleted. A manual Shred also deletes that site's hidden elements.</p>
 <h2 id="clear-browsing-data">Clear browsing data</h2>
-<p>Open the <strong>⋮</strong> menu and tap <strong>Clear data</strong> at the bottom (it's also in <strong>Settings</strong> and in the Tabs screen's menu). Tick what to clear:</p>
+<p>Open the <strong>⋮</strong> menu, tap <strong>Clear data</strong> at the bottom, then <strong>Browsing data</strong>. It's also available in <strong>Settings</strong> and the Tabs screen menu. Select what to clear:</p>
+<div class="shots"><figure><img src="../img/menu-clear-choice.webp" width="720" height="1600" loading="lazy" alt="Clear data: a sheet titled Clear data with Browsing data and Assistant data, each with a line on what it covers"></figure></div>
 <ul>
 <li><strong>Private tabs</strong>: closes them; their cookies and site data go with them.</li>
 <li><strong>Tabs</strong>: closes your regular tabs and deletes their saved copies.</li>
-<li><strong>History</strong>: the pages you visited.</li>
+<li><strong>History</strong>: the pages you visited. If <strong>Wayward remembers</strong> (Labs) keeps pages, it deletes those too, and the row says so.</li>
 <li><strong>Cookies and site data</strong>: signs you out of most sites.</li>
 <li><strong>Cached images and files</strong>: pages may load more slowly next time.</li>
 <li><strong>Site permissions</strong>: what you allowed or blocked for each site.</li>
+<li><strong>Collections</strong>: shown only when you have collections, and unchecked by default. Deletes every collection and saved page; highlights belong to collections and are deleted too (when you have highlights, the row notes them, including hidden ones).</li>
 </ul>
-<p>Whatever you tick, text you typed in pages and hadn't sent yet, which Wayward keeps to put back if a page has to load again, is deleted too.</p>
-<p>Then tap <strong>Clear</strong>. Wayward says <strong>Browsing data cleared</strong>. <strong>Bookmarks, start page shortcuts you added, saved tasks, downloads and settings are kept.</strong> The private start page's own shortcuts are kept too; Shred, Emergency delete, <strong>Exit Wayward</strong> and <strong>Delete everything when Wayward closes</strong> delete them along with your regular ones. A download under way keeps going.</p>
+<p>Regardless of which boxes you select, unsubmitted text you typed in pages (which Wayward keeps to restore if a page reloads) is always cleared.</p>
+<p>Then tap <strong>Clear</strong>. Once complete, Wayward displays <strong>Browsing data cleared</strong>. If part of the clear failed or timed out after a minute, it shows <strong>Wayward couldn't confirm that the browsing data was cleared. Try again.</strong> Bookmarks, added start page shortcuts (including private start page shortcuts), saved tasks, downloads, settings, and hidden page elements stay intact. Shred, Emergency delete, <strong>Exit Wayward</strong>, and <strong>Delete everything when Wayward closes</strong> do delete start page shortcuts. Downloads in progress keep going (pausing briefly if <strong>Cookies and site data</strong> is selected).</p>
 <div class="shots"><figure><img src="../img/menu-clear-data.webp" width="720" height="1600" loading="lazy" alt="Clear data: what to clear and how far back"></figure></div>
 <p>If it would close locked tabs, or private tabs behind their lock, it asks for your fingerprint, face or PIN first. It clears every space at once. It doesn't delete the browser's list of sites that asked to be opened only over a secure connection (it names sites you visited); the three ways of deleting everything below do. To clear just part of your history, like the last hour, use the broom in <strong>History</strong> instead (see <a href="../browsing/history.html">history</a>).</p>
 <h2 id="shred-one-site">Shred one site</h2>
-<p>Tap the shield in the address bar, then "Shred" and the site's name. Wayward asks first, then closes the site's tabs and deletes its cookies, logins, site data, cache, permissions, history and start page shortcuts, and says the site was shredded. Its bookmarks are kept. In a space with its own sign-ins, the site's data goes from every space.</p>
-<p>Turn on <strong>Shred automatically</strong> on the same sheet and the site's data is shredded by itself whenever none of its pages is open any more; the site stays set to shred automatically. A private tab's data already goes when the last private tab or Wayward closes.</p>
+<p>Tap the shield in the address bar, then "Shred" and the site's name. Wayward asks first. Then it closes the site's tabs and deletes these for the site:</p>
+<ul>
+<li>cookies</li>
+<li>sign-ins</li>
+<li>site data</li>
+<li>cache</li>
+<li>permissions</li>
+<li>history</li>
+<li>start page shortcuts</li>
+<li>its hidden elements, if you saved any with Clean up this page (see <a href="../ai-assistant/clean-up-page.html">Clean up this page: hide elements of a site</a>)</li>
+</ul>
+<p>Wayward then says the site was shredded. Its bookmarks are kept. In a space with its own sign-ins, the site's data goes from every space.</p>
+<p>Turn on <strong>Shred automatically</strong> on the same sheet and the site's data is shredded by itself whenever none of its pages is open any more; the site stays set to shred automatically. An automatic shred keeps the site's hidden elements. Only a Shred that you tap deletes them. A private tab's data already goes when the last private tab or Wayward closes.</p>
 <h2 id="emergency-delete">Emergency delete</h2>
 <p>When you need your tabs and browsing data gone right now: open the Tabs screen, tap <strong>⋮</strong>, then <strong>Emergency delete</strong> (in red, near the end of the list). Wayward asks <strong>Delete everything?</strong>; tap <strong>Delete everything</strong>, or <strong>Keep</strong> to stop.</p>
-<p>It closes every tab, private ones too, and every web app and link preview window, so no page is left open to write anything back. Then it deletes all browsing data, saved tabs, the assistant's chat, the shortcuts you added to the start page, and the sites you set to shred automatically, keep light (<strong>Settings</strong> &gt; <strong>Accessibility</strong>, <strong>Kept light</strong>) or always share with the assistant (<strong>Always shared</strong> in its settings). Browsing data includes the cached pages on your phone and the browser's list of sites that asked to be opened only over a secure connection. Your spaces go too, apart from Main. Bookmarks, saved tasks, downloads and other settings are kept, and a download under way keeps going. Among the settings kept are the ad blocker's per-site switches from regular tabs (<strong>Protection on this site</strong> and <strong>Block JavaScript on this site</strong>). Wayward then says <strong>Everything deleted</strong>. This can't be undone.</p>
+<p>It closes every tab, private ones too, and every web app and link preview window, so no page is left open to write anything back. Then it deletes:</p>
+<ul>
+<li>all browsing data</li>
+<li>saved tabs</li>
+<li>collections</li>
+<li>the assistant's chat</li>
+<li>the external tool servers you added, and their sign-ins</li>
+<li>every AI provider API key. To use the assistant again, reconnect or enter an API key in <strong>Settings</strong> &gt; <strong>AI assistant</strong>.</li>
+<li>the shortcuts you added to the start page (the private start page's too)</li>
+<li>the sites you set to shred automatically</li>
+<li>the sites you set to keep light (<strong>Settings</strong> &gt; <strong>Accessibility</strong>, <strong>Kept light</strong>)</li>
+<li>the sites you set to always share with the assistant (<strong>Always shared</strong> in its settings)</li>
+<li>the hidden elements of every site (Clean up this page)</li>
+<li>the pages kept by <strong>Wayward remembers</strong></li>
+<li>from <strong>Background activity</strong>: watched pages, snoozed tabs, pages ready for later, Recent activity, and the automatic backup's folder and key. Backups already saved in that folder stay.</li>
+</ul>
+<p>Browsing data includes cached pages on your device and the browser's list of sites that require HTTPS (HSTS). Your spaces other than Main are removed too. Bookmarks, saved tasks, downloads, and other settings stay intact, and any download in progress keeps going. Retained settings include the ad blocker's per-site switches from regular tabs (<strong>Protection on this site</strong> and <strong>Block JavaScript on this site</strong>). Once complete, Wayward displays <strong>Everything deleted</strong>. If any step failed or timed out after a minute, it displays <strong>Wayward couldn't confirm that everything was deleted. Try Emergency delete again.</strong> This cannot be undone.</p>
 <p>You can also put <strong>Emergency delete</strong> on the Tabs screen's bar, in <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Bars</strong> &gt; <strong>Tabs screen bar</strong>.</p>
 <div class="shots"><figure><img src="../img/tabs-emergency-ask.webp" width="720" height="1600" loading="lazy" alt="Emergency delete asks first: &quot;Delete everything?&quot;"></figure></div>
 <h2 id="delete-everything-and-close-wayward">Delete everything and close Wayward</h2>
-<p>Open the <strong>⋮</strong> menu and tap <strong>Exit Wayward</strong>, the last row of its lower card (it's also last in the Tabs screen's <strong>⋮</strong> menu, under <strong>Emergency delete</strong>). A sheet asks first; tap <strong>Delete everything and exit</strong>, or <strong>Cancel</strong> to stay.</p>
-<p>It deletes the same as Emergency delete and <strong>Delete everything when Wayward closes</strong> below, whether that switch is on or off: every tab, private and locked ones too (it doesn't ask for your unlock), cookies, logins, site data, cache, permissions, history, saved tabs, the assistant's chat, the shortcuts you added to the start page and the sites you set to shred automatically, keep light or always share. Your spaces stay, emptied. Bookmarks, saved tasks, downloads and other settings stay. Then Wayward says <strong>Everything deleted. Wayward closed.</strong>, and all its windows close, web apps' too, and leave recent apps. A download under way keeps going in its notification. Next time, Wayward opens on a fresh start page. This can't be undone.</p>
+<p>Open the <strong>⋮</strong> menu, tap <strong>More…</strong>, then <strong>Exit Wayward</strong>, its last row (it's also last in the Tabs screen's <strong>⋮</strong> menu, under <strong>Emergency delete</strong>). A sheet asks first; tap <strong>Delete everything and exit</strong>, or <strong>Cancel</strong> to stay.</p>
+<p>Whether <strong>Delete everything when Wayward closes</strong> is on or off, it deletes almost the same as Emergency delete, but your spaces stay, emptied:</p>
+<ul>
+<li>every tab, including private and locked tabs (without requiring authentication)</li>
+<li>cookies, sign-ins, site data, cache, permissions and history</li>
+<li>saved tabs</li>
+<li>collections</li>
+<li>the assistant's chat</li>
+<li>the external tool servers you added, and their sign-ins</li>
+<li>every AI provider API key. To use the assistant again, reconnect or enter an API key in <strong>Settings</strong> &gt; <strong>AI assistant</strong>.</li>
+<li>the shortcuts you added to the start page (the private start page's too)</li>
+<li>the sites you set to shred automatically, keep light or always share</li>
+<li>the hidden elements of every site (Clean up this page)</li>
+<li>the pages kept by <strong>Wayward remembers</strong></li>
+<li>from <strong>Background activity</strong>: watched pages, snoozed tabs, pages ready for later, Recent activity, and the automatic backup's folder and key. Backups already saved in that folder stay.</li>
+</ul>
+<p>Your spaces stay intact, emptied. Bookmarks, saved tasks, downloads, and other settings remain. Wayward displays <strong>Everything deleted. Wayward closed.</strong> and closes all its windows (including web apps) and removes itself from recent apps. Any download in progress continues in its notification. Next time, Wayward opens on a fresh start page. This cannot be undone.</p>
 <p>To hide <strong>Exit Wayward</strong> from both menus, turn it off in <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Menu</strong>.</p>
+<h2 id="clear-the-assistant-s-data">Clear the assistant's data</h2>
+<p>Open the <strong>⋮</strong> menu, tap <strong>Clear data</strong> at the bottom, then <strong>Assistant data</strong>. The Tabs screen's <strong>Clear data</strong> has the same option, and it is also the last row of <strong>Settings</strong> &gt; <strong>AI assistant</strong> in red (<strong>Clear assistant data</strong>). It clears only assistant data and nothing else. Select what to clear:</p>
+<ul>
+<li><strong>Current chat</strong>: its messages and action receipts. Locked chats are cleared too without requiring authentication, since nothing from the chat is displayed.</li>
+<li><strong>AI provider keys</strong>: every saved provider API key. Unchecked by default so your keys stay unless you select it. To use the assistant again afterward, reconnect or enter a key in <strong>Settings</strong> &gt; <strong>AI assistant</strong>.</li>
+<li><strong>Sites always shared</strong>: the sites whose pages go to the assistant without asking. After this, Wayward asks before it shares each of them again.</li>
+<li><strong>Tool servers</strong>: disconnects every server you added and forgets its sign-in. See <a href="../ai-assistant/outside-tools.html">tool servers</a>.</li>
+<li><strong>Saved tasks</strong>: unchecked by default. Saved task shortcuts already on your home screen remain there but stop working.</li>
+<li><strong>Turn the assistant off</strong>: unchecked by default so the assistant stays enabled unless you select it. Once turned off, it stays off until you re-enable it from the assistant panel or <strong>Settings</strong> &gt; <strong>AI assistant</strong>. Turning it off also clears the chat, so selecting this automatically selects <strong>Current chat</strong>.</li>
+</ul>
+<p>Wayward lists only what's there. Tap <strong>Clear</strong>. A message the assistant is working on stops, and an OpenRouter sign-in that's open closes. Wayward says <strong>Assistant data cleared</strong>. Chats you saved as files, your browsing data and your settings stay. The hidden elements of sites (Clean up this page) stay too: they are Shields settings, and you remove them from the shield. You can't undo this.</p>
+<div class="shots"><figure><img src="../img/clear-assistant-sheet.webp" width="720" height="1600" loading="lazy" alt="Clear data &gt; Assistant data: Clear assistant data with a box for each kind of the assistant&#x27;s data there is to clear, a line on what stays, and Clear in red"></figure></div>
 <h2 id="delete-everything-whenever-wayward-closes">Delete everything whenever Wayward closes</h2>
-<p>Turn on <strong>Settings</strong> &gt; <strong>Tabs and History</strong> &gt; <strong>Delete everything when Wayward closes</strong>. Then each time you swipe Wayward away in recent apps, Wayward deletes the same as <strong>Exit Wayward</strong>: all tabs, cookies, logins, site data, cache, permissions, history, saved tabs, the assistant's chat, the shortcuts you added to the start page and the sites you set to shred automatically, keep light or always share. If Android closes Wayward instead, or it had been in the background a while, the same is deleted the next time Wayward opens, before any old tab comes back. A web app or link preview window still open closes too, so its page can't put its data back. Bookmarks, saved tasks, downloads and other settings stay. A download under way keeps going in its notification.</p>
+<p>Turn on <strong>Settings</strong> &gt; <strong>Tabs and History</strong> &gt; <strong>Delete everything when Wayward closes</strong>. Then each time you swipe Wayward away in recent apps, Wayward deletes the same as <strong>Exit Wayward</strong>. Your collections and the automatic backup's folder and key stay. To see the list in Wayward, tap <strong>What it deletes</strong> under the switch. It opens a sheet with two cards, <strong>Deleted</strong> and <strong>Stays</strong>.</p>
+<div class="shots"><figure><img src="../img/delete-what-sheet.webp" width="720" height="1600" loading="lazy" alt="Settings &gt; Tabs and History &gt; What it deletes, under Delete everything when Wayward closes: Deleted above Stays, each one paragraph, and the guest mode line"></figure></div>
+<p>What it deletes:</p>
+<ul>
+<li>all tabs</li>
+<li>cookies, sign-ins, site data, cache, permissions and history</li>
+<li>saved tabs</li>
+<li>the assistant's chat</li>
+<li>the external tool servers you added, and their sign-ins</li>
+<li>every AI provider API key. To use the assistant again, reconnect or enter an API key in <strong>Settings</strong> &gt; <strong>AI assistant</strong>.</li>
+<li>the shortcuts you added to the start page (the private start page's too)</li>
+<li>the sites you set to shred automatically, keep light or always share</li>
+<li>the hidden elements of every site (Clean up this page)</li>
+<li>the pages kept by <strong>Wayward remembers</strong></li>
+<li>from <strong>Background activity</strong>: watched pages, snoozed tabs, pages ready for later and Recent activity. The automatic backup's folder and key stay, so backups go on.</li>
+</ul>
+<p>In guest mode, it deletes only the guest's tabs and data. Yours wait until you leave guest mode. See <a href="guest-mode.html">Hand your phone to a guest</a>.</p>
+<p>If Android closes Wayward or it has been in the background for a while, deletion runs the next time Wayward opens before any previous tab restores. Any open web app or link preview window closes too so its page cannot re-save data. Bookmarks, collections, spaces, saved tasks, downloads, and other settings remain, and any download in progress continues in its notification.</p>
 <p>This means you start signed out of every site each time.</p>
-<div class="shots"><figure><img src="../img/tabsset-end.webp" width="720" height="1600" loading="lazy" alt="Tabs and History, the end: History, and &quot;Delete everything when Wayward closes&quot; with what goes and what stays"></figure></div><h2>More in Privacy &amp; security</h2><ul class="pages"><li><a href="lock-it-down.html">Lock Wayward down</a></li><li><a href="shield-sheet.html">See what was blocked, and let a broken site through</a></li><li><a href="ad-blocking.html">Choose how much Wayward blocks</a></li><li><a href="block-pop-ups.html">Hide pop-ups and overlays on pages</a></li><li><a href="connection-settings.html">Secure connections, Secure DNS and the other privacy settings</a></li><li><a href="site-permissions.html">Camera, notifications and other site permissions</a></li><li><a href="private-tabs.html">Use private tabs</a></li><li><a href="spaces.html">Keep sign-ins apart with spaces</a></li><li><a href="locks.html">Lock a tab, your private tabs, a space or Downloads</a></li></ul>
+<div class="shots"><figure><img src="../img/tabsset-end.webp" width="720" height="1600" loading="lazy" alt="Tabs and History, the end: History, and &quot;Delete everything when Wayward closes&quot; with what goes and what stays"></figure></div><h2>More in Privacy &amp; security</h2><ul class="pages"><li><a href="lock-it-down.html">Lock Wayward down</a></li><li><a href="shield-sheet.html">See what was blocked, and let a broken site through</a></li><li><a href="ad-blocking.html">Choose how much Wayward blocks</a></li><li><a href="block-pop-ups.html">Hide pop-ups and overlays on pages</a></li><li><a href="connection-settings.html">Secure connections, Secure DNS and the other privacy settings</a></li><li><a href="site-permissions.html">Camera, notifications and other site permissions</a></li><li><a href="private-tabs.html">Use private tabs</a></li><li><a href="spaces.html">Keep sign-ins apart with spaces</a></li><li><a href="locks.html">Lock a tab, your private tabs, a space or Downloads</a></li><li><a href="guest-mode.html">Hand your phone to a guest</a></li><li><a href="upload-check.html">Check a file before you upload it</a></li><li><a href="background-activity.html">Background activity: watched pages, snoozed tabs and more</a></li></ul>
 </main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

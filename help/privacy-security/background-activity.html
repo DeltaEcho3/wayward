@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Background activity: watched pages, snoozed tabs and more · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/background-activity"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/background-activity">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<style>
+:root{--bg:#fff;--fg:#15171a;--muted:#5b6270;--card:#f4f5f7;--line:#e3e5e9;--accent:#6c4dff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b0b12;--fg:#e9eaec;--muted:#9aa1ad;--card:#15151c;--line:#26262e;--accent:#9d8bff;color-scheme:dark}
+.theme{flex:none;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--fg);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme:hover,.theme:focus-visible{border-color:var(--accent);outline:none}.theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;gap:14px;padding:8px 0 24px;border-bottom:1px solid var(--line);margin-bottom:24px}
+header img{width:48px;height:48px;border-radius:12px}header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:20px}
+.brand{background:linear-gradient(90deg,#1e9bff,#6c4dff,#e6409b,#ff9a3c);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--muted);font-size:14px;text-decoration:none}
+a{color:var(--accent)}h1{line-height:1.2}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--card)}
+code{background:var(--card);padding:2px 5px;border-radius:5px;font-size:14px}
+.draft{background:#fff4e5;color:#7a4a00;border:1px solid #f5c98a;padding:12px 14px;border-radius:10px;margin-bottom:20px}
+:root[data-theme="dark"] .draft{background:#2a1f0e;color:#f5c98a;border-color:#5a4220}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 8px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.crumbs a{color:var(--muted)}.crumbs form{margin-left:auto}.kind{color:var(--muted);font-size:14px;margin-top:-8px}
+.shots{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0}.shots figure{margin:0;flex:0 1 300px;max-width:100%}
+.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.shot-missing{aspect-ratio:9/20;border:2px dashed var(--line);border-radius:14px;padding:16px;font-size:13px;color:var(--muted);overflow:hidden}
+.shot-missing b{display:block;color:var(--fg);margin-bottom:6px;word-break:break-all}
+ul.pages{padding-left:20px}ul.pages li{margin:4px 0}.cats{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.cats .card{margin:0}.cats h2{font-size:18px;margin:0 0 4px}.cats p{margin:0;color:var(--muted);font-size:14px}
+input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.crumbs input[type=search]{width:180px;padding:4px 8px;font-size:14px}#results{padding-left:20px}#results .muted{color:var(--muted);font-size:14px}
+</style></head>
+<body><main><header><img src="../../icon.png" alt=""><a href="../../index.html"><span class="brand">Wayward</span></a><nav><a href="../../index.html">Home</a><a href="../../help/index.html">Help</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a><a href="../../support.html">Support</a><a href="../../oss/">Open-source parts</a></nav><button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">Privacy &amp; security</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>Background activity: watched pages, snoozed tabs and more</h1><p class="kind">How-to</p><p><strong>Background activity</strong> is what Wayward does when it isn't on your screen. It is a Labs feature. Turn it on in <strong>Settings</strong> &gt; <strong>Labs</strong> &gt; <strong>Background activity</strong>. Then you'll find two rows in <strong>Settings</strong> &gt; <strong>Shields &amp; Privacy</strong>: <strong>Watched pages</strong> and <strong>Background activity</strong>.</p>
+<h2 id="when-the-jobs-run">When the jobs run</h2>
+<p>Android decides when background work runs, not Wayward. On battery it's often a few hours apart, and further apart at night. So Wayward never promises a clock time. It says "around 19:00" or "usually a few hours apart".</p>
+<ul>
+<li>Wayward uses no exact alarms, and it never asks Android to let it skip the battery limits.</li>
+<li>If you want the jobs to run more often, set Wayward's battery use to <strong>Unrestricted</strong> in your phone's settings. <strong>Open battery settings</strong> opens Wayward's page there. Wayward can't change it for you.</li>
+<li>If your phone restricts Wayward, the screen says so. Nothing runs until you open Wayward.</li>
+</ul>
+<h2 id="the-background-activity-screen">The Background activity screen</h2>
+<ul>
+<li><strong>Pause everything</strong> is first. It stops every job until you turn it off. Snoozed tabs still come back when you open Wayward. To find it from anywhere in Settings, search for "pause".</li>
+<li>Each job has a row that says what it holds, such as "1 page, 1 changed", "2 pages saved" or <strong>None snoozed</strong>. The <strong>Automatic backup</strong> row says <strong>Off</strong>, or how often it backs up and when it last ran. Tap a row for the job's own page.</li>
+<li>Under the jobs, a line says that downloads keep going in the background, with their notification.</li>
+<li><strong>Battery use</strong> shows your phone's setting for Wayward, with a line on when Android runs the jobs and <strong>Open battery settings</strong>.</li>
+<li><strong>Recent activity</strong> lists each run and how it ended, including when Android stopped it. The runs sit under a heading for each day (today, yesterday, then the weekday or the date), each with its time. The list stays on this phone and never names a page or a site. Pick how long it keeps a run in <strong>Keep for</strong>: <strong>3 days</strong>, <strong>7 days</strong>, <strong>14 days</strong> or <strong>30 days</strong>. <strong>Clear this list</strong> empties it.</li>
+</ul>
+<div class="shots"><figure><img src="../img/background-screen.webp" width="720" height="1600" loading="lazy" alt="Settings &gt; Shields &amp; Privacy &gt; Background activity: Pause everything, each job&#x27;s row with what it holds, the Downloads line, Battery use with its note, and Recent activity"></figure></div>
+<h2 id="snoozed-tabs">Snoozed tabs</h2>
+<div class="shots"><figure><img src="../img/background-snooze.webp" width="720" height="1600" loading="lazy" alt="A tab&#x27;s Snooze on the Tabs screen: Snooze this tab, This evening, Tomorrow morning, This weekend (Next weekend on a weekend), each with its around time, and Pick a day and time"></figure></div>
+<p>To snooze a tab, hold it on the Tabs screen and tap <strong>Snooze</strong>. Then pick when it comes back:</p>
+<ul>
+<li><strong>This evening</strong> (offered before 17:00), around 19:00</li>
+<li><strong>Tomorrow morning</strong>, around 8:00</li>
+<li><strong>This weekend</strong>, Saturday around 9:00. On a Saturday or a Sunday it says <strong>Next weekend</strong> and picks the Saturday after.</li>
+<li><strong>Next time on Wi-Fi</strong>, shown only while your phone isn't on Wi-Fi</li>
+<li><strong>Pick a day and time</strong>, to pick any later day and time. Tap a day at the top, or pick one in the month, up to 12 months ahead. The days at the top are <strong>Tomorrow</strong>, the day after, and the next Saturday and Monday. Then tap a time of day, or <strong>Other…</strong> to set the hour and minutes. A time that has already passed can't be picked. The line over the button says when the tab comes back. Tap <strong>Snooze</strong> (or <strong>Change time</strong> for a tab that is already snoozed).</li>
+</ul>
+<div class="shots"><figure><img src="../img/background-pick-time.webp" width="720" height="1600" loading="lazy" alt="Pick a day and time: the four day chips, the month with today ringed and the picked day filled, the time chips, the line saying when the tab comes back, and Snooze"></figure></div>
+<p>The tab closes, so it costs nothing while it waits. Snoozed tabs wake only inside Wayward. When Wayward is open at or after the time you picked, the tab comes back on the Tabs screen with a dot. There's no notification.</p>
+<p>If no tab is snoozed, <strong>Background activity</strong> &gt; <strong>Snoozed tabs</strong> says how to snooze one, and <strong>Open the Tabs screen</strong> takes you there.</p>
+<p>Snoozed tabs wait on the <strong>Inactive tabs</strong> screen, in a <strong>Snoozed tabs</strong> section at the top. While tabs are snoozed, the inactive tabs card on the Tabs screen says how many, like <strong>Inactive: 3 · Snoozed: 2</strong>. If no tab is inactive, or <strong>Inactive tabs</strong> is off, the card still shows, with <strong>Snoozed: 2</strong>. Tap the card to see them. The same list is also in <strong>Background activity</strong> &gt; <strong>Snoozed tabs</strong>. For each tab, the list says when it comes back:</p>
+<div class="shots"><figure><img src="../img/background-inactive.webp" width="720" height="1600" loading="lazy" alt="Inactive tabs with a snoozed tab: Snoozed tabs with its count, when it comes back, Bring back now, Change time and Delete"></figure></div>
+<ul>
+<li><strong>Bring back now</strong> brings it back to the Tabs screen at once.</li>
+<li><strong>Change time</strong> lets you pick when it comes back, with the same choices.</li>
+<li><strong>Delete</strong> deletes it.</li>
+</ul>
+<p>The snoozed tabs aren't on the private side or in guest mode.</p>
+<p>Wayward doesn't snooze private tabs, locked tabs, or tabs in a space with a lock. If you lock a space later, its snoozed tabs, pages ready for later and watched pages stay out of sight until you open the space, and its snoozed tabs wait to come back until then. Wayward also stops fetching and checking that space's pages while the space is locked, and they don't count in the notification. When you open the space, Wayward checks its watched pages while Wayward is open. It also fetches the space's waiting pages then, on Wi-Fi, and only while charging if you chose that.</p>
+<h2 id="ready-for-later">Ready for later</h2>
+<p>To save a page for offline reading, hold its tab on the Tabs screen and tap <strong>Save for later</strong>. On Wi-Fi, Wayward fetches the page and saves its text encrypted on your device so you can read it offline. To wait until your phone is plugged in as well, turn on <strong>Only while charging</strong>.</p>
+<div class="shots"><figure><img src="../img/background-later.webp" width="720" height="1600" loading="lazy" alt="Ready for later: the description, Only while charging, and each saved page with Saved today, Read, Open live site, and Delete"></figure></div>
+<ul>
+<li>Wayward fetches the page as a signed-out visitor sees it, with no cookies. A page behind a sign-in keeps only what such a visitor gets.</li>
+<li>HTTPS pages only, and never pages on your device, local network, or a private network.</li>
+<li>If the list is full, Wayward says so. Delete a page first.</li>
+<li>It keeps the headings, paragraphs and lists, not pictures or videos.</li>
+<li>Each saved page's line says when Wayward saved it: <strong>Saved today</strong>, <strong>Saved yesterday</strong>, or Saved and the day.</li>
+<li>Tap a saved page or <strong>Read</strong> to read Wayward's offline copy. <strong>Open live site</strong> opens the live page in a new tab.</li>
+<li>It cleans itself up: Wayward deletes a page a day after you open it, and any page after 30 days.</li>
+<li>If Wayward couldn't fetch a page after 3 tries, the page says so. Tap <strong>Try again</strong> to start over.</li>
+<li>If nothing is saved yet, the list says how to save a page, and <strong>Open the Tabs screen</strong> takes you there.</li>
+</ul>
+<h2 id="watched-pages">Watched pages</h2>
+<p>Wayward checks a page periodically and notifies you when it changes. To watch a page, open the <strong>⋮</strong> menu on the page and tap <strong>More…</strong>, then <strong>Watch this page</strong>, hold its tab on the Tabs screen and tap <strong>Watch this page</strong>, or open <strong>Watched pages</strong> and tap <strong>Watch current page</strong>. If the current page cannot be watched, a note explains why (such as <strong>Only HTTPS pages can be watched.</strong>). If the page is already watched, the menu shows <strong>Watching this page</strong>, which opens the list.</p>
+<p>To view your watched pages, open the <strong>⋮</strong> menu and tap <strong>Watched pages</strong>. Tap an entry to open its details, adjust watch rules, or tap <strong>Open live site</strong> to open it in a new tab. Tap <strong>Delete</strong> to stop watching it. To hide these two menu items, configure <strong>Settings</strong> &gt; <strong>Customize</strong> &gt; <strong>Menu</strong>.</p>
+<div class="shots"><figure><img src="../img/background-watched.webp" width="720" height="1600" loading="lazy" alt="Watched pages: a watched page with its status line, and either the reason the current page cannot be watched or Watch current page"></figure></div>
+<ul>
+<li>Wayward checks your watched pages while it's open, about once an hour. <strong>Check now</strong> checks them at once.</li>
+<li>Under <strong>Page limit</strong>, pick how many pages Wayward watches: <strong>25 pages</strong>, <strong>50 pages</strong> or <strong>No limit</strong>. 50 and no limit use more battery and data, and can slow your phone while it checks.</li>
+<li><strong>Check in the background</strong> also checks when Wayward isn't open, about every <strong>6 hours</strong>, <strong>12 hours</strong> or <strong>Day</strong>. If you want, add <strong>Only on Wi-Fi</strong> or <strong>Only while charging</strong>.</li>
+<li>For each page, choose what to monitor: <strong>Page text</strong> or <strong>Price</strong> (Price works on pages that publish structured price data, as most online stores do).</li>
+<li>Choose <strong>Notify when</strong>: <strong>Any change</strong>, <strong>Price drops below</strong>, <strong>Text appears</strong>, or <strong>Text disappears</strong>. Pages with price data also show a <strong>Price over time</strong> chart.</li>
+</ul>
+<p>Wayward monitors HTTPS pages only. It fetches each page signed out with no cookies and keeps no copy of the page; it never fetches pages on your device, local network, or private networks. It stores only a content fingerprint of the text and the price if present. The first check sets the starting point for future comparisons, and missed checks are not caught up later (each check compares against the previous one). Notifications show only how many pages changed, never which ones, and do not appear on your lock screen. Tap the notification to open <strong>Watched pages</strong>.</p>
+<h2 id="automatic-backup">Automatic backup</h2>
+<p><strong>Automatic backup</strong> is in two places: <strong>Settings</strong> &gt; <strong>Backup</strong>, under the cards, and its row on the <strong>Background activity</strong> screen. Both open the same page. The row on <strong>Backup</strong> says how it stands: <strong>Off</strong>, or how often it backs up and when it last ran.</p>
+<p><strong>Automatic backup</strong> saves your settings, hidden elements included, to a folder you pick. Wayward encrypts it with a passphrase you choose. It backs up while your phone charges: <strong>Weekly</strong> to start, or <strong>Daily</strong> or <strong>Monthly</strong>. Android decides the exact time.</p>
+<ol>
+<li>Tap <strong>Folder</strong> and pick a folder.</li>
+<li>Tap <strong>Passphrase</strong>, type it twice and tap <strong>Save</strong>. Use at least 12 characters.</li>
+<li>Turn on <strong>Back up automatically</strong>.</li>
+</ol>
+<p>Wayward doesn't keep your passphrase and can't get it back for you. It keeps only a key made from it, locked by your phone, so it can back up while you're away. It keeps the newest 3 backups in the folder. <strong>Back up now</strong> makes one at once.</p>
+<p>To restore, open <strong>Settings</strong> &gt; <strong>Backup</strong>, tap <strong>Restore</strong> and pick the .wbak file. Wayward asks for the passphrase in <strong>Open automatic backup</strong>. Type it and tap <strong>Open</strong>.</p>
+<h2 id="what-each-wipe-does">What each wipe does</h2>
+<ul>
+<li><strong>Emergency delete</strong> and <strong>Exit Wayward</strong> delete all of it: watched pages, snoozed tabs, pages ready for later, Recent activity, and the automatic backup's folder and key. Backup files already in your folder stay. They're your files.</li>
+<li><strong>Clear browsing data</strong>: <strong>History</strong> clears Recent activity. Clearing regular tabs deletes snoozed tabs too.</li>
+<li>If <strong>Delete everything when Wayward closes</strong> is on, each close deletes watched pages, snoozed tabs, pages ready for later and Recent activity. It keeps the automatic backup's folder and key, so backups go on.</li>
+<li><strong>Shred</strong> a site deletes its watched pages, snoozed tabs and pages ready for later.</li>
+<li>Deleting a space deletes what the jobs kept from its tabs.</li>
+</ul>
+<h2 id="guest-mode-and-the-switch">Guest mode and the switch</h2>
+<ul>
+<li>Nothing runs while guest mode is on. Snoozed tabs wait until it ends.</li>
+<li>If you turn the Labs switch off, nothing runs and what the jobs kept stays, hidden. Snoozed tabs still come back.</li>
+</ul><h2>More in Privacy &amp; security</h2><ul class="pages"><li><a href="lock-it-down.html">Lock Wayward down</a></li><li><a href="shield-sheet.html">See what was blocked, and let a broken site through</a></li><li><a href="ad-blocking.html">Choose how much Wayward blocks</a></li><li><a href="block-pop-ups.html">Hide pop-ups and overlays on pages</a></li><li><a href="connection-settings.html">Secure connections, Secure DNS and the other privacy settings</a></li><li><a href="site-permissions.html">Camera, notifications and other site permissions</a></li><li><a href="private-tabs.html">Use private tabs</a></li><li><a href="spaces.html">Keep sign-ins apart with spaces</a></li><li><a href="locks.html">Lock a tab, your private tabs, a space or Downloads</a></li><li><a href="guest-mode.html">Hand your phone to a guest</a></li><li><a href="upload-check.html">Check a file before you upload it</a></li><li><a href="clear-data.html">Clear data, Shred a site, or delete everything</a></li></ul>
+</main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Labs: explore experimental features · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/labs"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/labs">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<style>
+:root{--bg:#fff;--fg:#15171a;--muted:#5b6270;--card:#f4f5f7;--line:#e3e5e9;--accent:#6c4dff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b0b12;--fg:#e9eaec;--muted:#9aa1ad;--card:#15151c;--line:#26262e;--accent:#9d8bff;color-scheme:dark}
+.theme{flex:none;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--fg);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme:hover,.theme:focus-visible{border-color:var(--accent);outline:none}.theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;gap:14px;padding:8px 0 24px;border-bottom:1px solid var(--line);margin-bottom:24px}
+header img{width:48px;height:48px;border-radius:12px}header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:20px}
+.brand{background:linear-gradient(90deg,#1e9bff,#6c4dff,#e6409b,#ff9a3c);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--muted);font-size:14px;text-decoration:none}
+a{color:var(--accent)}h1{line-height:1.2}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--card)}
+code{background:var(--card);padding:2px 5px;border-radius:5px;font-size:14px}
+.draft{background:#fff4e5;color:#7a4a00;border:1px solid #f5c98a;padding:12px 14px;border-radius:10px;margin-bottom:20px}
+:root[data-theme="dark"] .draft{background:#2a1f0e;color:#f5c98a;border-color:#5a4220}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 8px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.crumbs a{color:var(--muted)}.crumbs form{margin-left:auto}.kind{color:var(--muted);font-size:14px;margin-top:-8px}
+.shots{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0}.shots figure{margin:0;flex:0 1 300px;max-width:100%}
+.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.shot-missing{aspect-ratio:9/20;border:2px dashed var(--line);border-radius:14px;padding:16px;font-size:13px;color:var(--muted);overflow:hidden}
+.shot-missing b{display:block;color:var(--fg);margin-bottom:6px;word-break:break-all}
+ul.pages{padding-left:20px}ul.pages li{margin:4px 0}.cats{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.cats .card{margin:0}.cats h2{font-size:18px;margin:0 0 4px}.cats p{margin:0;color:var(--muted);font-size:14px}
+input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.crumbs input[type=search]{width:180px;padding:4px 8px;font-size:14px}#results{padding-left:20px}#results .muted{color:var(--muted);font-size:14px}
+</style></head>
+<body><main><header><img src="../../icon.png" alt=""><a href="../../index.html"><span class="brand">Wayward</span></a><nav><a href="../../index.html">Home</a><a href="../../help/index.html">Help</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a><a href="../../support.html">Support</a><a href="../../oss/">Open-source parts</a></nav><button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">Make it yours</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>Labs: explore experimental features</h1><p class="kind">How-to</p><p>Labs is where Wayward's experimental features start. Each feature is off until you turn it on, and you can turn it off again at any time.</p>
+<h2 id="open-labs">Open Labs</h2>
+<ol>
+<li>Open the <strong>⋮</strong> menu and tap <strong>Settings</strong>.</li>
+<li>Scroll to the end of Settings and tap <strong>Labs</strong>.</li>
+</ol>
+<p>The features are in five groups: <strong>Privacy and safety</strong>, <strong>Reading and saving</strong>, <strong>The assistant</strong>, <strong>Video</strong> and <strong>Tabs and home screen</strong>. Each has a switch and a one-line note on what it does. <strong>How Labs works</strong>, at the top, opens this page.</p>
+<div class="shots"><figure><img src="../img/labs-screen.webp" width="720" height="1600" loading="lazy" alt="Settings &gt; Labs: How Labs works at the top, the features under their group labels (Privacy and safety first), each with its switch and one-line note"></figure></div>
+<p>A small dot next to a feature's name marks it as new. The dots disappear once you open Labs.</p>
+<p>While a feature is on, a line under it says where to find it. <strong>Open Highlights</strong>, <strong>Open Collections</strong>, <strong>Open History</strong>, <strong>Open Downloads</strong> and <strong>Open Background activity</strong> take you straight there. <strong>Clean up this page</strong> says <strong>Ask in the assistant</strong>, and <strong>Guest mode</strong> says <strong>In the ⋮ menu</strong>.</p>
+<div class="shots"><figure><img src="../img/labs-screen-on.webp" width="720" height="1600" loading="lazy" alt="Labs with features on: the line under each says where it is, such as Open Highlights and Open Collections"></figure></div>
+<h2 id="turn-a-feature-on-or-off">Turn a feature on or off</h2>
+<p>Tap a feature's switch to turn it on. Tap it again to turn it off.</p>
+<ul>
+<li>If you turn a feature off, Wayward keeps what the feature saved. The feature does nothing until you turn it on again.</li>
+</ul>
+<h2 id="the-features">The features</h2>
+<p>They are in the order the Labs screen shows them.</p>
+<h3 id="privacy-and-safety">Privacy and safety</h3>
+<ul>
+<li><strong>Private session summary</strong>: when your last private tab closes, a notice shows how many tabs closed and how many ads and trackers were blocked. Your next private start page displays the same counts in a small card until you leave the page or tap its X. Only counts are shown, never site names, and nothing is saved. Turning the feature off clears any pending notice and card counts. See <a href="../privacy-security/private-tabs.html">Use private tabs</a>.</li>
+<li><strong>Lookalike warning</strong>: Wayward checks the site's name on a page that asks for a password or a card number. It compares the name with the sites in your history and bookmarks. If the name is close to a site you know well, Wayward warns you. Wayward does the check on your phone and sends nothing. It can miss a fake site, so check the address yourself too. See <a href="../privacy-security/connection-settings.html#the-lookalike-warning">The lookalike warning</a>.</li>
+<li><strong>Upload check</strong>: before a site receives a PDF, Office document, or video you selected, Wayward reveals hidden metadata inside it (such as author name, comments, or recording location) and can strip supported metadata from its temporary copy while leaving your original file untouched. See <a href="../privacy-security/upload-check.html">Check a file before you upload it</a>.</li>
+<li><strong>Guest mode</strong>: lets someone use Wayward on your phone without access to your tabs, bookmarks, downloads, or chats. Guests get separate tabs that save no history, along with basic browsing tools. Only your authentication ends it: your fingerprint, face, or PIN, or a 6-digit Wayward PIN if your phone has no screen lock. See <a href="../privacy-security/guest-mode.html">Hand your phone to a guest</a>.</li>
+</ul>
+<h3 id="reading-and-saving">Reading and saving</h3>
+<ul>
+<li><strong>Highlights</strong>: select words on a page and tap <strong>Highlight</strong>. Wayward saves them to a collection named Highlights. It keeps only the words, the page's address and title, the date and the space. When you open the page again in a regular tab, Wayward shows how many highlights it has, and you can jump to each one. Wayward doesn't change the page, so the site can't see your highlights. When you jump to one, Find in page selects its words, and the site can see that selection. It doesn't work in private tabs. If you turn the feature off, Wayward keeps your highlights and hides them. See <a href="../browsing/collections.html#highlights">Highlights</a>.</li>
+<li><strong>Digests</strong>: make a collection's saved pages into one EPUB or PDF file to read in any book app or PDF app. Wayward makes the file on your phone and sends nothing. You find Digests on the <strong>Collections</strong> side of <strong>Bookmarks</strong>. Wayward keeps them encrypted on your phone. If you turn the feature off, Wayward keeps your Digests and hides them. See <a href="../browsing/collections.html#digests">Digests</a>.</li>
+<li><strong>Wayward remembers</strong>: search the text of articles you've read in regular tabs directly from <strong>History</strong>. Wayward stores them encrypted on your device for your chosen retention period (30 days by default) and never saves pages from private tabs. You control when a page counts as read and when the assistant may search. Turning the feature off keeps saved pages hidden until they expire. See <a href="../browsing/history.html#search-the-words-of-pages-you-read-labs">Search the words of pages you read</a>.</li>
+</ul>
+<h3 id="the-assistant">The assistant</h3>
+<ul>
+<li><strong>Clean up this page</strong>: the assistant points at elements of a page that you ask it to hide. You save them in Shields, and they stay hidden on that site. Private tabs never hide elements: they show pages as they are. It needs the AI assistant. See <a href="../ai-assistant/clean-up-page.html">Clean up this page: hide elements of a site</a>.</li>
+<li><strong>Ask about an image</strong>: hold an image on a page and tap <strong>Ask AI about this image</strong>. The assistant can describe it, extract its text, or translate its text. Wayward sends the image to your AI provider only when you tap one of those actions. Needs the AI assistant. While enabled, choose where answers appear beneath its switch: <strong>In the open chat</strong> (the default), <strong>In a new chat</strong>, or <strong>In a pop-up sheet</strong>. See <a href="../ai-assistant/ask-about-image.html">Ask about an image</a>.</li>
+<li><strong>External Tools</strong>: send an answer from the assistant, a saved page, a collection, a highlight, or a file stored inside Wayward to one of your connected tools. A confirmation card displays everything being shared, and nothing is sent until you tap <strong>Send</strong>. See <a href="../ai-assistant/outside-tools.html#send-to-a-tool">External Tools</a>.</li>
+</ul>
+<h3 id="video">Video</h3>
+<ul>
+<li><strong>Clips</strong>: create a clip from a video or audio file in Downloads, saved as a new file. Choose video, audio only, or GIF. Wayward creates clips locally on your device and sends nothing. See <a href="../downloads-video/save-a-part.html">Clips</a>.</li>
+<li><strong>Why a video can't play</strong>: if a video on a page can't play, Wayward finds out why and says so in a short notice. To find out, it asks the video's own site once for the start of the file. Where it helps, the notice has <strong>Download</strong>. See <a href="../downloads-video/page-video.html#when-a-video-can-t-play">When a video can't play</a>.</li>
+</ul>
+<h3 id="tabs-and-home-screen">Tabs and home screen</h3>
+<ul>
+<li><strong>Background activity</strong>: watch pages for changes, snooze tabs, keep pages ready for later and back up on a schedule. You find it in <strong>Settings</strong> &gt; <strong>Shields &amp; Privacy</strong>. You choose how many watched pages Wayward checks. Android decides when background work runs, so Wayward gives "around" times. See <a href="../privacy-security/background-activity.html">Background activity</a>.</li>
+<li><strong>Widget buttons</strong>: adds up to 4 buttons to the search bar of Wayward's home screen widget, such as <strong>New private tab</strong> or <strong>Collections</strong>. You pick them for each widget. The widget never shows your pages or their names. See <a href="../browsing/home-screen.html#pick-the-buttons-on-the-widget-labs">The widget and home-screen shortcuts</a>.</li>
+<li><strong>Boom bap haptics</strong>: when a download finishes, your phone taps a short beat. It stays still when your phone is on silent or Do Not Disturb, and for downloads from private tabs or in guest mode.</li>
+</ul>
+<h2 id="what-labs-leaves-alone">What Labs leaves alone</h2>
+<ul>
+<li>A settings backup doesn't hold the Labs switches. If you restore a backup, no feature turns on. Turn on the features you want again on the new phone.</li>
+<li><strong>Clear browsing data</strong> leaves the switches as they are.</li>
+<li><strong>Emergency delete</strong>, <strong>Delete everything and exit</strong> and <strong>Delete everything when Wayward closes</strong> leave the switches as they are, as they leave other settings. They delete some of what the features saved: the hidden elements of <strong>Clean up this page</strong>, the pages kept by <strong>Wayward remembers</strong> and Background activity's lists. <strong>Emergency delete</strong> and <strong>Delete everything and exit</strong> also delete your highlights and Digests, with your collections. Clips stay, like your other downloads. See <a href="../privacy-security/clear-data.html">Clear data, Shred a site, or delete everything</a>.</li>
+</ul><h2>More in Make it yours</h2><ul class="pages"><li><a href="theme-color-icon.html">Change the theme, color and app icon</a></li><li><a href="dark-mode.html">Turn on dark mode for Wayward and websites</a></li><li><a href="customize-bar.html">Change the bottom bar&#x27;s buttons</a></li><li><a href="customize-menu.html">Reorder or hide menu items</a></li><li><a href="customize-tabs-bar.html">Change the Tabs screen&#x27;s bar</a></li><li><a href="home-page.html">Change how the start page looks</a></li><li><a href="text-size.html">Make text bigger, or zoom any site</a></li><li><a href="languages.html">Change Wayward&#x27;s language, and the languages sites see</a></li></ul>
+</main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

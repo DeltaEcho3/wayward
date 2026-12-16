@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bring your bookmarks and settings · Wayward help</title><script defer src="../taps.js"></script>
+<title>Bring your bookmarks and settings · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/bring-your-things"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/bring-your-things">
 <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
 <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
 <style>
@@ -48,7 +48,7 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <p>Chrome on a phone can't save the file, but Google Takeout can, all on the phone:</p>
 <ol>
 <li>Make sure Chrome keeps its bookmarks in your Google Account. In Chrome, open "Settings", tap your name, then "Save in account". Bookmarks kept only on the phone don't go to Takeout.</li>
-<li>Go to takeout.google.com with the same account. Untick everything except Chrome, then "Next step" and "Create export".</li>
+<li>Go to takeout.google.com with the same account. Uncheck everything except Chrome, then tap "Next step" and "Create export".</li>
 <li>Google emails you a link, sometimes after a while. Download the archive, then open it in your Files app and tap "Extract".</li>
 <li>The file is in the Takeout folder, then Chrome: Bookmarks.html.</li>
 </ol>
@@ -76,11 +76,11 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <li>Tap <strong>Choose file</strong> and pick the file.</li>
 </ol>
 <p>Your bookmarks land in a new folder named for the day you imported them, like <strong>Imported Nov 14, 2026</strong>, and Wayward says how many came in. You can also import from the first-run setup's <strong>Bring your things</strong> page.</p>
-<div class="shots"><figure><img src="../img/bookmarks-more.webp" width="720" height="1600" loading="lazy" alt="The Bookmarks screen&#x27;s three dots: Export bookmarks and Import bookmarks"></figure></div>
+<div class="shots"><figure><img src="../img/bookmarks-more.webp" width="720" height="1600" loading="lazy" alt="The Library&#x27;s three dots, with Bookmarks picked: Export bookmarks and Import bookmarks"></figure></div>
 <p>If it doesn't work:</p>
 <ul>
 <li><strong>No bookmarks found in that file.</strong> Wayward found no bookmarks it could read in it: the file may be empty, or not a bookmarks file. Export again from the other browser, and pick the .html file it saves.</li>
-<li><strong>That file is too big to import.</strong> Try exporting a smaller part, like one folder at a time.</li>
+<li><strong>This file exceeds the 10 MB import limit.</strong> Try exporting a smaller part, like one folder at a time.</li>
 <li><strong>Couldn't read or save the file.</strong> Your phone couldn't open it. Copy it to your phone's Downloads folder and try again.</li>
 </ul>
 <h2 id="save-your-bookmarks-to-a-file">Save your bookmarks to a file</h2>
@@ -106,16 +106,16 @@ input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;
 <p>The file has your choices in Settings: Shields (and uBlock Origin's filter lists), search, tabs and history, your theme and color, Customize (bars, menu, start page), accessibility, video and audio, the languages websites see, most download settings, the AI assistant's provider, model, name and personality, and your spaces' names and colors.</p>
 <p>It leaves out anything secret or about the sites you visit:</p>
 <ul>
-<li>your AI key, so you'll need to add it again;</li>
-<li>locks, and the AI assistant's on switch and how much it may do on its own;</li>
+<li>your AI API key, so you'll need to enter it again;</li>
+<li>locks, whether the AI assistant is enabled, and its approval settings;</li>
 <li>your bookmarks, start page shortcuts (the private start page's shortcuts too, so they don't move to a new phone), tabs, history and downloads;</li>
-<li>sites you picked for anything, like sites kept light or always shared with the assistant;</li>
-<li>your download folder, the home-screen icon, Wayward's own language and your wallpaper picture.</li>
+<li>per-site exceptions, such as sites kept light or always shared with the assistant. There is one optional exception: if you select <strong>Include hidden elements (names the sites)</strong> on the Backup screen, the file includes elements you hid with Clean up this page, which means the file will list those site names;</li>
+<li>your download folder, home-screen icon, app language, and wallpaper image.</li>
 </ul>
 <h2 id="if-something-goes-wrong">If something goes wrong</h2>
 <ul>
 <li><strong>That isn't a Wayward settings file.</strong> Pick the .json file Wayward saved.</li>
-<li><strong>Settings restored, but uBlock Origin's filter lists couldn't be set. Try again in a moment.</strong> Everything else came back. Restore the same file again in a minute.</li>
+<li><strong>Settings restored, though uBlock Origin's filter lists couldn't be applied yet. Try again in a moment.</strong> Everything else came back. Restore the same file again in a minute.</li>
 <li><strong>Couldn't read or save the file.</strong> Your phone couldn't read or write it there. Try another folder.</li>
 </ul><h2>More in Getting started</h2><ul class="pages"><li><a href="first-run.html">Set up Wayward the first time</a></li><li><a href="default-browser.html">Make Wayward your default browser</a></li><li><a href="the-bars.html">Get to know the bars</a></li><li><a href="minimum-bar.html">Use the Minimalist Address Bar</a></li><li><a href="the-menu.html">Find your way around the menu</a></li><li><a href="new-phone.html">Move Wayward to a new phone</a></li></ul>
 </main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>

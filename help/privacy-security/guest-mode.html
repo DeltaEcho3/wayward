@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hand your phone to a guest · Wayward help</title><script defer src="../taps.js"></script><link rel="canonical" href="https://waywardbrowser.com/help/guest-mode"><meta http-equiv="refresh" content="0;url=https://waywardbrowser.com/help/guest-mode">
+<script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}catch(e){}</script>
+<link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png"><link rel="apple-touch-icon" sizes="180x180" href="../../apple-touch-icon.png">
+<style>
+:root{--bg:#fff;--fg:#15171a;--muted:#5b6270;--card:#f4f5f7;--line:#e3e5e9;--accent:#6c4dff;color-scheme:light}
+:root[data-theme="dark"]{--bg:#0b0b12;--fg:#e9eaec;--muted:#9aa1ad;--card:#15151c;--line:#26262e;--accent:#9d8bff;color-scheme:dark}
+.theme{flex:none;width:36px;height:36px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--fg);cursor:pointer;display:flex;align-items:center;justify-content:center}
+.theme:hover,.theme:focus-visible{border-color:var(--accent);outline:none}.theme svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.theme .sun{display:none}:root[data-theme="dark"] .theme .sun{display:block}:root[data-theme="dark"] .theme .moon{display:none}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:760px;margin:0 auto;padding:24px 20px 64px}
+header{display:flex;align-items:center;gap:14px;padding:8px 0 24px;border-bottom:1px solid var(--line);margin-bottom:24px}
+header img{width:48px;height:48px;border-radius:12px}header a{color:var(--fg);text-decoration:none;font-weight:700;font-size:20px}
+.brand{background:linear-gradient(90deg,#1e9bff,#6c4dff,#e6409b,#ff9a3c);-webkit-background-clip:text;background-clip:text;color:transparent}
+nav{margin-left:auto;display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--muted);font-size:14px;text-decoration:none}
+a{color:var(--accent)}h1{line-height:1.2}table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}
+th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}th{background:var(--card)}
+code{background:var(--card);padding:2px 5px;border-radius:5px;font-size:14px}
+.draft{background:#fff4e5;color:#7a4a00;border:1px solid #f5c98a;padding:12px 14px;border-radius:10px;margin-bottom:20px}
+:root[data-theme="dark"] .draft{background:#2a1f0e;color:#f5c98a;border-color:#5a4220}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+.crumbs{font-size:14px;color:var(--muted);margin:0 0 8px;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.crumbs a{color:var(--muted)}.crumbs form{margin-left:auto}.kind{color:var(--muted);font-size:14px;margin-top:-8px}
+.shots{display:flex;flex-wrap:wrap;gap:16px;margin:16px 0}.shots figure{margin:0;flex:0 1 300px;max-width:100%}
+.shots img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+.shot-missing{aspect-ratio:9/20;border:2px dashed var(--line);border-radius:14px;padding:16px;font-size:13px;color:var(--muted);overflow:hidden}
+.shot-missing b{display:block;color:var(--fg);margin-bottom:6px;word-break:break-all}
+ul.pages{padding-left:20px}ul.pages li{margin:4px 0}.cats{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}
+.cats .card{margin:0}.cats h2{font-size:18px;margin:0 0 4px}.cats p{margin:0;color:var(--muted);font-size:14px}
+input[type=search]{width:100%;font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg)}
+.crumbs input[type=search]{width:180px;padding:4px 8px;font-size:14px}#results{padding-left:20px}#results .muted{color:var(--muted);font-size:14px}
+</style></head>
+<body><main><header><img src="../../icon.png" alt=""><a href="../../index.html"><span class="brand">Wayward</span></a><nav><a href="../../index.html">Home</a><a href="../../help/index.html">Help</a><a href="../../privacy.html">Privacy</a><a href="../../terms.html">Terms</a><a href="../../support.html">Support</a><a href="../../oss/">Open-source parts</a></nav><button class="theme" id="theme" type="button" aria-label="Switch to dark mode" title="Dark mode"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button></header>
+<div class="crumbs"><a href="../index.html">Help</a> › <a href="index.html">Privacy &amp; security</a><form action="../index.html" role="search"><input type="search" name="q" placeholder="Search the help" aria-label="Search the help"></form></div><h1>Hand your phone to a guest</h1><p class="kind">How-to</p><p><strong>Guest mode</strong> lets someone use Wayward on your phone without accessing your tabs, history, bookmarks, collections, downloads, or chats. The guest gets separate tabs that save no history and are deleted when guest mode ends. Only your authentication ends guest mode. It is a free Labs feature; turn it on in <strong>Settings</strong> &gt; <strong>Labs</strong> &gt; <strong>Guest mode</strong>.</p>
+<h2 id="start-guest-mode">Start guest mode</h2>
+<p>Open the <strong>⋮</strong> menu on a page or on the Tabs screen and tap <strong>Guest mode</strong>. A short sheet, <strong>Hand your phone to a guest?</strong>, says what the guest gets and how you leave. To close it without starting, swipe it down, tap outside it or use Back.</p>
+<ul>
+<li>If your phone has a screen lock, tap <strong>Start guest mode</strong>. Guest mode starts at once. You leave it with your fingerprint, face or PIN.</li>
+<li>If your phone has no screen lock, tap <strong>Next</strong> and set a 6-digit Wayward PIN (entering it twice to confirm). You use this PIN to leave guest mode and to open Settings while guest mode is active. The PIN applies only to guest mode; Wayward stores only a one-way protected hash of it locally and deletes that when guest mode ends.</li>
+</ul>
+<div class="shots"><figure><img src="../img/guest-start-sheet.webp" width="720" height="1600" loading="lazy" alt="Menu &gt; Guest mode (Labs): Hand your phone to a guest?, what the guest gets, how leaving works (the Wayward PIN on a phone with no screen lock), and one button"></figure></div>
+<p>If you forget the Wayward PIN, the only way out of guest mode is to clear Wayward's storage in Android's settings. That deletes everything in Wayward: your tabs, bookmarks, downloads, chats and settings.</p>
+<p>If your private tabs are open when guest mode starts, they stay hidden until you leave guest mode. They come back behind the private tabs' lock if <strong>Lock private tabs</strong> is on. They stay hidden even if <strong>Close private tabs when the screen locks</strong> is on and the screen locks during guest mode. That setting closes the guest's tabs then, and a new guest tab opens.</p>
+<h2 id="what-the-guest-can-do">What the guest can do</h2>
+<p>The guest can browse with tabs, go back and forward, and reload. They can use <strong>Find in page</strong>, <strong>Reader view</strong>, <strong>Translate page</strong> and <strong>Desktop site</strong>. They can share a page and upload a file to a page. Android's share and file screens are your phone's, so they can show your contacts, photos and files.</p>
+<p>The guest can download files. Their downloads stay inside Wayward, in a list only they see, and Wayward deletes them when guest mode ends. To keep a file, the guest shares it before then.</p>
+<p>The address bar shows <strong>Guest</strong>. Tap it to see <strong>You're in guest mode</strong> and <strong>Leave guest mode</strong>.</p>
+<h2 id="what-the-guest-can-t-do">What the guest can't do</h2>
+<p>The guest can't see or open your tabs, your private tabs, <strong>History</strong>, <strong>Bookmarks</strong>, collections, your downloads, the assistant, your saved tasks or <strong>Spaces</strong>. The address bar suggests none of your history or bookmarks. The start page shows none of your shortcuts.</p>
+<p><strong>Settings</strong> displays a lock icon in guest mode. Tapping it requires your device authentication or Wayward PIN, and opens Settings for that visit only. Settings re-locks when you return to a page, leave Wayward, or turn off the screen.</p>
+<p>Wayward doesn't offer your saved passwords in a guest's tab, and it doesn't offer what's on your clipboard in the address bar.</p>
+<p>If a site's certificate can't be verified, the guest sees the warning page with no way to open the site anyway.</p>
+<p><strong>Clear browsing data</strong>, <strong>Emergency delete</strong> and <strong>Delete everything and exit</strong> aren't there in guest mode. Nor are the settings that would change yours, such as translation's always and never choices. A guest can't cancel your downloads from their notifications, also ones that were already running when guest mode started. If <strong>Open when done</strong> is on, your downloads that finish in guest mode don't open by themselves.</p>
+<h2 id="leave-guest-mode">Leave guest mode</h2>
+<p>Tap <strong>Leave guest mode</strong> on the guest start page, in the <strong>⋮</strong> menu or on the <strong>Guest</strong> mark. On the start page, it's the outlined button on the <strong>Guest mode</strong> card. Wayward asks for your fingerprint, face or PIN, or for the Wayward PIN if you set one. Then it deletes the guest's tabs, their sites' data, their downloads and their upload copies. Your tabs come back as you left them. Wayward also empties your phone's clipboard, whatever is on it, so nothing the guest copied waits for you.</p>
+<p>After 5 wrong tries of the Wayward PIN, you have to wait before the next try. Each wrong try after that makes the wait longer. Closing Wayward doesn't reset the count, and changing the phone's clock doesn't shorten the wait. If the phone restarts, the whole wait starts again.</p>
+<p>If someone removes your phone's screen lock during guest mode, Wayward asks you to set a screen lock again first. Then you unlock with it. A session you started with the Wayward PIN keeps asking for that PIN, even if a screen lock is set later.</p>
+<p>Nothing else ends guest mode:</p>
+<ul>
+<li>Back, the home screen, closing the last tab or swiping Wayward away doesn't end it.</li>
+<li>If Wayward closes or your phone restarts, Wayward starts in guest mode again. It deletes what was left from before.</li>
+<li>If <strong>Delete everything when Wayward closes</strong> is on, closing Wayward during guest mode deletes only the guest's tabs and data. Yours wait until you leave guest mode.</li>
+<li>A link from another app, a shortcut on your home screen or the widget's search opens a guest tab. The assistant from another app, a saved task's icon and the widget's <strong>Ask AI</strong> aren't there for the guest.</li>
+<li>The widget's buttons (Labs): <strong>New tab</strong> and <strong>Scan QR code</strong> open a guest tab, and <strong>Downloads</strong> shows the guest's own downloads. <strong>New private tab</strong> and the buttons for your own screens say <strong>Not available in guest mode.</strong></li>
+</ul>
+<h2 id="what-guest-mode-doesn-t-cover">What guest mode doesn't cover</h2>
+<p>Guest mode covers Wayward only. The guest can still open other apps and see your notifications in Android's notification shade. Your keyboard can still show words it learned from you. Some keyboards keep a clipboard history of their own, which Wayward can't clear. It may also learn words the guest types in a page's own boxes. To keep a guest in Wayward, use Android's app pinning:</p>
+<ol>
+<li>In your phone's settings, search for "App pinning". On some phones it's "Pin windows" or "Screen pinning".</li>
+<li>Turn it on, and turn on asking for your PIN before unpinning.</li>
+<li>Before you hand the phone over, pin Wayward from the recent apps screen.</li>
+</ol>
+<h2 id="lock-settings-when-you-re-not-in-guest-mode">Lock Settings when you're not in guest mode</h2>
+<p><strong>Settings</strong> &gt; <strong>Shields &amp; Privacy</strong> &gt; <strong>Lock Settings</strong> requires your fingerprint, face, or PIN before opening Settings, History, Bookmarks, <strong>Clear data</strong>, <strong>Exit Wayward</strong>, and <strong>Emergency delete</strong>. Until you unlock History or Bookmarks, the address bar won't suggest your history or bookmarks, and <strong>Recently visited</strong> and <strong>Most visited sites</strong> stay hidden. The assistant, the highlights chip, and <strong>External Tools</strong> also won't access your collections, saved pages, or pages Wayward remembers. <strong>Save to collection</strong> requires authentication before listing your collections. Lock Settings requires a device screen lock, and turning it on or off also requires authentication. See <a href="locks.html">locks</a>.</p><h2>More in Privacy &amp; security</h2><ul class="pages"><li><a href="lock-it-down.html">Lock Wayward down</a></li><li><a href="shield-sheet.html">See what was blocked, and let a broken site through</a></li><li><a href="ad-blocking.html">Choose how much Wayward blocks</a></li><li><a href="block-pop-ups.html">Hide pop-ups and overlays on pages</a></li><li><a href="connection-settings.html">Secure connections, Secure DNS and the other privacy settings</a></li><li><a href="site-permissions.html">Camera, notifications and other site permissions</a></li><li><a href="private-tabs.html">Use private tabs</a></li><li><a href="spaces.html">Keep sign-ins apart with spaces</a></li><li><a href="locks.html">Lock a tab, your private tabs, a space or Downloads</a></li><li><a href="upload-check.html">Check a file before you upload it</a></li><li><a href="background-activity.html">Background activity: watched pages, snoozed tabs and more</a></li><li><a href="clear-data.html">Clear data, Shred a site, or delete everything</a></li></ul>
+</main><script>(function(){var b=document.getElementById("theme"),r=document.documentElement;function show(){var d=r.getAttribute("data-theme")==="dark";b.setAttribute("aria-label",d?"Switch to light mode":"Switch to dark mode");b.title=d?"Light mode":"Dark mode"}b.addEventListener("click",function(){var d=r.getAttribute("data-theme")==="dark";if(d)r.removeAttribute("data-theme");else r.setAttribute("data-theme","dark");try{localStorage.setItem("theme",d?"light":"dark")}catch(e){}show()});show()})()</script></body></html>
